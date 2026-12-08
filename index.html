@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="自選股">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>台股自選股</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#fff; --text:#14171c; --muted:#6b7280; --line:#e6e8ec;
+  --up:#e5343a; --down:#0d9b57; --flat:#6b7280; --accent:#2563eb; --chip:#eef0f3;
+  --shadow:0 1px 2px rgba(0,0,0,.05),0 2px 8px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0f1115; --card:#181b21; --text:#eef0f3; --muted:#9aa1ad; --line:#272b33;
+  --up:#ff5a5f; --down:#2fc47a; --flat:#9aa1ad; --accent:#60a5fa; --chip:#22262e; --shadow:none;
+}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.45 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+.num{font-variant-numeric:tabular-nums;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Roboto",sans-serif}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line)}
+header h1{font-size:19px;margin:0;font-weight:700;flex:1}
+.status{font-size:12px;color:var(--muted);text-align:right;line-height:1.3}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;background:var(--chip);color:var(--muted)}
+.pill.open{background:color-mix(in srgb,var(--up) 15%,transparent);color:var(--up)}
+button.icon{border:0;background:var(--chip);color:var(--text);width:36px;height:36px;border-radius:50%;font-size:17px;cursor:pointer}
+button.icon.spin{animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+main{max-width:640px;margin:0 auto;padding:12px 12px 24px}
+section[hidden]{display:none}
+h2{font-size:14px;color:var(--muted);font-weight:600;margin:18px 4px 8px;letter-spacing:.02em}
+.card{background:var(--card);border-radius:14px;box-shadow:var(--shadow);margin-bottom:10px;border:1px solid var(--line)}
+.q{display:grid;grid-template-columns:1fr 92px auto;align-items:center;gap:10px;padding:12px 14px;cursor:pointer}
+.q .nm{font-weight:650;font-size:16.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.q .cd{font-size:12px;color:var(--muted)}
+.q .px{text-align:right;min-width:92px}
+.q .px b{display:block;font-size:19px;font-weight:700}
+.q .px span{font-size:13px;font-weight:600}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--flat)}
+.badge{display:inline-block;font-size:10.5px;padding:0 5px;border-radius:4px;background:var(--chip);color:var(--muted);margin-left:4px;vertical-align:1px}
+.badge.lim{background:var(--up);color:#fff}.badge.limd{background:var(--down);color:#fff}
+.spark{width:92px;height:34px;display:block}
+.detail{border-top:1px solid var(--line);padding:10px 14px 14px;display:none}
+.card.open .detail{display:block}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font-size:12px;color:var(--muted);margin-bottom:8px}
+.stats div b{display:block;color:var(--text);font-size:14px;font-weight:600}
+.big{width:100%;height:150px;display:block}
+.range{display:flex;gap:6px;margin:6px 0 10px}
+.range button,.chips button{border:0;background:var(--chip);color:var(--muted);padding:5px 12px;border-radius:99px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.range button.on,.chips button.on{background:var(--text);color:var(--bg)}
+.news a{display:block;padding:11px 14px;color:inherit;text-decoration:none;border-top:1px solid var(--line)}
+.news a:first-child{border-top:0}
+.news a:active{background:var(--chip)}
+.news .t{font-size:15.5px;line-height:1.45}
+.news .m{font-size:12px;color:var(--muted);margin-top:3px}
+.detail .news a{padding:9px 0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none;position:sticky;top:calc(57px + env(safe-area-inset-top));z-index:3;background:var(--bg)}
+.chips::-webkit-scrollbar{display:none}
+.basis{font-size:13px;color:var(--muted);padding:0 4px 6px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;background:color-mix(in srgb,var(--card) 92%,transparent);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border:0;background:none;color:var(--muted);padding:8px 0 7px;font-size:11.5px;font-weight:600;cursor:pointer}
+nav button i{display:block;font-style:normal;font-size:20px;line-height:1.2}
+nav button.on{color:var(--accent)}
+.empty{color:var(--muted);text-align:center;padding:30px 0;font-size:14px}
+.foot{color:var(--muted);font-size:11.5px;text-align:center;margin-top:18px;line-height:1.6}
+.stale{opacity:.6}
+</style>
+</head>
+<body>
+<header>
+  <h1>台股自選股</h1>
+  <div class="status"><span id="mkt" class="pill">—</span><br><span id="upd" class="num">載入中…</span></div>
+  <button class="icon" id="reload" aria-label="重新整理">↻</button>
+</header>
+
+<main>
+  <section id="tab-watch">
+    <div id="watch"></div>
+    <h2>自選股新聞</h2>
+    <div class="card news" id="watch-news"></div>
+  </section>
+
+  <section id="tab-market" hidden>
+    <div id="indices"></div>
+    <div class="basis num" id="basis"></div>
+    <h2>台指期 · 盤勢新聞</h2>
+    <div class="card news" id="market-news"></div>
+  </section>
+
+  <section id="tab-news" hidden>
+    <div class="chips" id="chips"></div>
+    <div class="card news" id="news-list"></div>
+  </section>
+
+  <div class="foot">資料來源：臺灣證交所 / 櫃買中心 MIS、期交所、Yahoo Finance、Google 新聞<br>
+    由 GitHub Actions 定時更新，盤中約 10 分鐘一次，非即時報價，僅供參考</div>
+</main>
+
+<nav>
+  <button data-tab="watch" class="on"><i>★</i>自選股</button>
+  <button data-tab="market"><i>📈</i>大盤·台指期</button>
+  <button data-tab="news"><i>📰</i>新聞</button>
+</nav>
+
+<script>
+const $ = s => document.querySelector(s);
+let Q = null, N = null, newsFilter = "all";
+const open = new Set(JSON.parse(localStorage.getItem("open") || "[]"));
+const ranges = JSON.parse(localStorage.getItem("ranges") || "{}");
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = (v, d) => v == null ? "—" : Number(v).toLocaleString("zh-TW", {minimumFractionDigits: d, maximumFractionDigits: d});
+const dec = v => v == null ? 2 : (v >= 1000 ? 0 : 2);
+const cls = c => c > 0 ? "up" : c < 0 ? "down" : "flat";
+const sign = c => c > 0 ? "▲" : c < 0 ? "▼" : "";
+
+function ago(iso){
+  if(!iso) return "";
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (m < 1) return "剛剛";
+  if (m < 60) return m + " 分鐘前";
+  if (m < 1440) return Math.floor(m / 60) + " 小時前";
+  if (m < 10080) return Math.floor(m / 1440) + " 天前";
+  return new Date(iso).toLocaleDateString("zh-TW", {month: "numeric", day: "numeric"});
+}
+function hhmm(iso){
+  if(!iso) return "—";
+  return new Date(iso).toLocaleString("zh-TW", {timeZone: "Asia/Taipei", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false});
+}
+
+function marketState(){
+  const t = new Date(new Date().toLocaleString("en-US", {timeZone: "Asia/Taipei"}));
+  const d = t.getDay(), m = t.getHours() * 60 + t.getMinutes();
+  if (d === 0 || d === 6) return ["休市", false];
+  if (m >= 540 && m <= 810) return ["盤中", true];
+  if (m >= 525 && m < 540) return ["盤前", false];
+  return ["已收盤", false];
+}
+
+function spark(hist, color, w = 92, h = 34, n = 60, axis = false){
+  const pts = (hist || []).slice(-n).map(x => x[1]);
+  if (pts.length < 2) return `<svg class="${axis ? "big" : "spark"}"></svg>`;
+  const min = Math.min(...pts), max = Math.max(...pts), pad = axis ? 14 : 3, r = (max - min) || 1;
+  const xy = pts.map((v, i) => [(i / (pts.length - 1)) * w, pad + (1 - (v - min) / r) * (h - pad * 2)]);
+  const d = xy.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join("");
+  const id = "g" + Math.random().toString(36).slice(2, 8);
+  const area = d + `L${w} ${h}L0 ${h}Z`;
+  let labels = "";
+  if (axis){
+    const hs = hist.slice(-n);
+    labels = `<text x="2" y="10" font-size="10" fill="var(--muted)">${fmt(max, dec(max))}</text>
+      <text x="2" y="${h - 2}" font-size="10" fill="var(--muted)">${fmt(min, dec(min))}</text>
+      <text x="${w - 2}" y="${h - 2}" font-size="10" fill="var(--muted)" text-anchor="end">${hs[0][0].slice(5)} – ${hs[hs.length - 1][0].slice(5)}</text>`;
+  }
+  return `<svg class="${axis ? "big" : "spark"}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
+    <defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${color}" stop-opacity=".22"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient></defs>
+    <path d="${area}" fill="url(#${id})"/><path d="${d}" fill="none" stroke="${color}" stroke-width="${axis ? 1.8 : 1.6}" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+    ${labels}</svg>`;
+}
+const colorOf = c => getComputedStyle(document.documentElement).getPropertyValue(c > 0 ? "--up" : c < 0 ? "--down" : "--flat").trim();
+
+function newsItems(items, max){
+  if (!items || !items.length) return `<div class="empty">暫無新聞</div>`;
+  return items.slice(0, max).map(n => `<a href="${esc(n.link)}" target="_blank" rel="noopener">
+    <div class="t">${esc(n.title)}</div><div class="m">${esc(n.source)}${n.source ? " · " : ""}${ago(n.time)}${n.tag ? " · " + esc(n.tag) : ""}</div></a>`).join("");
+}
+const topic = id => (N?.topics || []).find(t => t.id === id);
+
+function quoteCard(s, isIndex){
+  const c = s.change ?? 0, d = dec(s.price);
+  const key = s.code, isOpen = open.has(key);
+  const rng = ranges[key] || 60;
+  let badges = "";
+  if (!isIndex) badges += `<span class="badge">${s.market === "otc" ? "上櫃" : "上市"}</span>`;
+  if (s.session) badges += `<span class="badge">${esc(s.session)}</span>`;
+  if (s.limit_up && s.price >= s.limit_up) badges += `<span class="badge lim">漲停</span>`;
+  if (s.limit_down && s.price <= s.limit_down) badges += `<span class="badge limd">跌停</span>`;
+  const vol = s.volume == null ? "—" : fmt(s.volume, 0) + (isIndex ? (s.code === "TXF" ? " 口" : "") : " 張");
+  const rel = !isIndex ? topic(s.code) : null;
+  return `<div class="card ${isOpen ? "open" : ""} ${s.stale ? "stale" : ""}" data-key="${esc(key)}">
+    <div class="q">
+      <div><div class="nm">${esc(s.name)}</div><div class="cd num">${esc(s.code === "TXF" ? (s.symbol || "TXF") : s.code)}${badges}</div></div>
+      ${spark(s.history, colorOf(c))}
+      <div class="px num ${cls(c)}"><b>${fmt(s.price, d)}</b><span>${sign(c)} ${fmt(Math.abs(c), d)} (${fmt(Math.abs(s.change_pct ?? 0), 2)}%)</span></div>
+    </div>
+    <div class="detail">
+      <div class="stats num">
+        <div>開盤<b>${fmt(s.open, d)}</b></div><div>最高<b class="up">${fmt(s.high, d)}</b></div>
+        <div>最低<b class="down">${fmt(s.low, d)}</b></div><div>昨收<b>${fmt(s.prev_close, d)}</b></div>
+      </div>
+      <div class="stats num" style="grid-template-columns:repeat(2,1fr)">
+        <div>${isIndex && s.code !== "TXF" ? "成交金額(億)" : "成交量"}<b>${isIndex && s.code !== "TXF" && s.volume != null ? fmt(s.volume / 100, 0) : vol}</b></div>
+        <div>資料時間<b>${hhmm(s.time)}</b></div>
+      </div>
+      ${s.history && s.history.length > 1 ? `<div class="range" data-key="${esc(key)}">
+        ${[[22,"1月"],[60,"3月"],[130,"6月"]].map(([n,l]) => `<button data-n="${n}" class="${n == rng ? "on" : ""}">${l}</button>`).join("")}
+      </div>${spark(s.history, colorOf(c), 320, 150, rng, true)}` : ""}
+      ${rel ? `<h2 style="margin:14px 0 2px">${esc(s.name)} 相關新聞</h2><div class="news">${newsItems(rel.items, 5)}</div>` : ""}
+    </div></div>`;
+}
+
+function render(){
+  const [st, on] = marketState();
+  $("#mkt").textContent = st; $("#mkt").className = "pill" + (on ? " open" : "");
+  if (Q) {
+    $("#upd").textContent = "更新 " + hhmm(Q.updated);
+    $("#watch").innerHTML = Q.stocks.map(s => quoteCard(s, false)).join("");
+    $("#indices").innerHTML = Q.indices.map(s => quoteCard(s, true)).join("");
+    const tx = Q.indices.find(x => x.code === "TAIEX"), f = Q.indices.find(x => x.code === "TXF");
+    $("#basis").innerHTML = tx && f && tx.price && f.price
+      ? `期現價差（台指期 − 加權）：<span class="${cls(f.price - tx.price)}">${f.price - tx.price > 0 ? "+" : ""}${fmt(f.price - tx.price, 2)}</span> 點` : "";
+  }
+  if (N) {
+    const merged = [];
+    for (const s of (Q?.stocks || [])) for (const n of (topic(s.code)?.items || [])) merged.push({...n, tag: s.name});
+    merged.sort((a, b) => (b.time || "").localeCompare(a.time || ""));
+    $("#watch-news").innerHTML = newsItems(merged, 12);
+    const mk = [...(topic("futures")?.items || []).slice(0, 6), ...(topic("market")?.items || []).slice(0, 6)]
+      .sort((a, b) => (b.time || "").localeCompare(a.time || ""));
+    $("#market-news").innerHTML = newsItems(mk, 12);
+    $("#chips").innerHTML = [["all", "全部"], ...N.topics.map(t => [t.id, t.label])]
+      .map(([id, l]) => `<button data-id="${esc(id)}" class="${id === newsFilter ? "on" : ""}">${esc(l)}</button>`).join("");
+    let list;
+    if (newsFilter === "all") {
+      const seen = new Set(); list = [];
+      for (const t of N.topics) for (const n of t.items) if (!seen.has(n.link)) { seen.add(n.link); list.push({...n, tag: t.label}); }
+      list.sort((a, b) => (b.time || "").localeCompare(a.time || ""));
+    } else list = topic(newsFilter)?.items || [];
+    $("#news-list").innerHTML = newsItems(list, 60);
+  }
+}
+
+async function load(){
+  $("#reload").classList.add("spin");
+  const t = Date.now();
+  try {
+    const [q, n] = await Promise.all([
+      fetch("data/quotes.json?t=" + t, {cache: "no-store"}).then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch("data/news.json?t=" + t, {cache: "no-store"}).then(r => r.ok ? r.json() : null).catch(() => null),
+    ]);
+    if (q) Q = q; if (n) N = n;
+    if (!Q && !N) $("#upd").textContent = "尚無資料";
+    render();
+  } finally { $("#reload").classList.remove("spin"); }
+}
+
+document.addEventListener("click", e => {
+  const tab = e.target.closest("nav button");
+  if (tab) {
+    document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b === tab));
+    document.querySelectorAll("main > section").forEach(s => s.hidden = s.id !== "tab-" + tab.dataset.tab);
+    localStorage.setItem("tab", tab.dataset.tab); scrollTo(0, 0); return;
+  }
+  const rb = e.target.closest(".range button");
+  if (rb) { ranges[rb.parentElement.dataset.key] = +rb.dataset.n; localStorage.setItem("ranges", JSON.stringify(ranges)); render(); return; }
+  const chip = e.target.closest(".chips button");
+  if (chip) { newsFilter = chip.dataset.id; render(); return; }
+  const q = e.target.closest(".q");
+  if (q) {
+    const card = q.parentElement, k = card.dataset.key;
+    card.classList.toggle("open"); card.classList.contains("open") ? open.add(k) : open.delete(k);
+    localStorage.setItem("open", JSON.stringify([...open]));
+  }
+});
+$("#reload").onclick = load;
+const savedTab = localStorage.getItem("tab");
+if (savedTab) document.querySelector(`nav button[data-tab="${savedTab}"]`)?.click();
+load();
+setInterval(() => { if (!document.hidden) load(); }, 3 * 60 * 1000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>
