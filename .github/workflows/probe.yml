@@ -1,0 +1,12 @@
+name: probe
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        default: ""
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/probe.py ${{ github.event.inputs.urls }}
