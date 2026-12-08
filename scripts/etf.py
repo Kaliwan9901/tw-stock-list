@@ -280,10 +280,13 @@ def live_prices(codes):
     out = {}
     for i in range(0, len(codes), 20):
         chunk = codes[i:i + 20]
-        try:
-            out.update(mis_quotes([f"tse_{c}.tw" for c in chunk]))
-        except Exception as e:
-            log("MIS chunk failed:", e)
+        for attempt in range(2):
+            try:
+                out.update(mis_quotes([f"tse_{c}.tw" for c in chunk]))
+                break
+            except Exception as e:
+                log("MIS chunk failed:", e)
+                time.sleep(2)
         time.sleep(0.6)
     return out
 
