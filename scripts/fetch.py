@@ -200,8 +200,25 @@ def official_history(code, market, months=7):
         except Exception as e:
             log("history", code, m, "failed:", e)
         time.sleep(1.5)
-    rows = sorted({d: c for d, c in rows}.items())
-    return [[d, c] for d, c in rows]
+    rows = [[d, c] for d, c in sorted({d: c for d, c in rows}.items())]
+    return adjust_splits(rows)
+
+
+def adjust_splits(h):
+    """Scale prices before a split / par-value change (jump > 3x in one day)."""
+    h = [list(x) for x in h]
+    for i in range(len(h) - 1, 0, -1):
+        a, b = h[i - 1][1], h[i][1]
+        if not a or not b:
+            continue
+        r = a / b
+        if r > 3 or r < 1 / 3:
+            k = r if r > 1 else 1 / r
+            k = min((2, 3, 4, 5, 6, 7, 8, 10, 20, 25, 40, 50, 100), key=lambda c: abs(c - k))
+            f = k if r > 1 else 1 / k
+            for j in range(i):
+                h[j][1] = round(h[j][1] / f, 2)
+    return h
 
 
 def merge_history(hist, date, price, keep=140):
@@ -330,8 +347,8 @@ def build_quotes(cfg, force_history=False):
     prev_f = old_idx.get("TXF", {})
     if fut:
         fut["code"] = "TXF"
-        m = re.search(r"(\d)(\d{2})$", fut.get("name", ""))
-        fut["contract"] = f"{int(m.group(2))}月" if m else ""
+        m = re.search(r"(\d{1,2})\d$", fut.get("name", ""))
+        fut["contract"] = f"{int(m.group(1))}月" if m else ""
         fut["name"] = "台指期"
         hist = prev_f.get("history") or []
         if fut.get("time") and fut.get("session") == "日盤":
