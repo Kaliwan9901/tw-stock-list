@@ -158,6 +158,59 @@ def _yahoo_prev(meta, hist):
     return hist[-1][1]
 
 
+
+# ---------------------------------------------------------------- official daily history
+def _roc(d):
+    y, m, dd = re.split(r"[/-]", d.strip())
+    y = int(y)
+    return f"{y + 1911 if y < 1911 else y:04d}-{int(m):02d}-{int(dd):02d}"
+
+
+def _months_back(n):
+    t = dt.datetime.now(TZ).date().replace(day=1)
+    out = []
+    for _ in range(n):
+        out.append(t)
+        t = (t - dt.timedelta(days=1)).replace(day=1)
+    return out[::-1]
+
+
+def official_history(code, market, months=7):
+    """Daily closes from TWSE / TPEx. code 'TAIEX' = 加權指數."""
+    import time
+    rows = []
+    for m in _months_back(months):
+        try:
+            if code == "TAIEX":
+                url = f"https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date={m:%Y%m%d}&response=json"
+                data, ci = json.loads(http_get(url)).get("data") or [], 4
+            elif market == "tse":
+                url = (f"https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date={m:%Y%m%d}"
+                       f"&stockNo={code}&response=json")
+                data, ci = json.loads(http_get(url)).get("data") or [], 6
+            else:
+                url = (f"https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code={code}"
+                       f"&date={m:%Y/%m/%d}&response=json")
+                js = json.loads(http_get(url))
+                data, ci = ((js.get("tables") or [{}])[0].get("data") or []), 6
+            for r in data:
+                c = num(r[ci])
+                if c is not None:
+                    rows.append([_roc(r[0]), c])
+        except Exception as e:
+            log("history", code, m, "failed:", e)
+        time.sleep(1.5)
+    rows = sorted({d: c for d, c in rows}.items())
+    return [[d, c] for d, c in rows]
+
+
+def merge_history(hist, date, price, keep=140):
+    h = [x for x in (hist or []) if x[0] != date]
+    if date and price is not None:
+        h.append([date, price])
+    h.sort(key=lambda x: x[0])
+    return h[-keep:]
+
 # ---------------------------------------------------------------- TAIFEX
 def taifex_txf():
     """Nearest-month TAIEX futures (台指期) quote, day or night session."""
@@ -215,7 +268,7 @@ def taifex_txf():
 
 
 # ---------------------------------------------------------------- quotes
-def build_quotes(cfg):
+def build_quotes(cfg, force_history=False):
     old = load_json("quotes.json", {})
     old_stocks = {s["code"]: s for s in old.get("stocks", [])}
     old_idx = {s["code"]: s for s in old.get("indices", [])}
@@ -229,60 +282,64 @@ def build_quotes(cfg):
     except Exception as e:
         log("MIS failed:", e)
 
-    stocks = []
-    for s in stocks_cfg:
-        code = s["code"]
-        ysym = f"{code}.TW" if s["market"] == "tse" else f"{code}.TWO"
-        item = {"code": code, "name": s["name"], "market": s["market"]}
-        q = mis.get(code)
-        hist = None
-        try:
-            yq, hist = yahoo_chart(ysym)
-            if not q or q.get("price") is None:
-                q = yq
-        except Exception as e:
-            log("Yahoo", ysym, "failed:", e)
-        prev = old_stocks.get(code, {})
-        if q and q.get("price") is not None:
-            item.update({k: v for k, v in q.items() if v is not None and k != "name"})
-            if q.get("name") and s["name"] == code:
-                item["name"] = q["name"]
-        else:
-            item.update({k: v for k, v in prev.items() if k not in ("history",)})
-            item["stale"] = True
-        item["history"] = hist if hist else prev.get("history", [])
-        stocks.append(item)
-
-    indices = []
-    for code, mis_code, ysym, name in (("TAIEX", "t00", "^TWII", "加權指數"),
-                                       ("TPEX", "o00", "^TWOII", "櫃買指數")):
-        item = {"code": code, "name": name}
-        q = mis.get(mis_code)
-        hist = None
-        try:
-            yq, hist = yahoo_chart(ysym)
-            if not q or q.get("price") is None:
-                q = yq
-        except Exception as e:
-            log("Yahoo", ysym, "failed:", e)
+    def finish(item, q, prev, hist_key, market, ysym):
+        if not q or q.get("price") is None:
+            try:
+                q, _ = yahoo_chart(ysym, rng="5d")
+            except Exception as e:
+                log("Yahoo", ysym, "failed:", e)
         if q and q.get("price") is not None:
             item.update({k: v for k, v in q.items() if v is not None and k not in ("name", "full_name")})
         else:
-            item.update({k: v for k, v in old_idx.get(code, {}).items() if k != "history"})
+            item.update({k: v for k, v in prev.items() if k != "history"})
             item["stale"] = True
-        item["history"] = hist if hist else old_idx.get(code, {}).get("history", [])
-        indices.append(item)
+        hist = prev.get("history") or []
+        if hist_key and (force_history or len(hist) < 100):
+            fresh = official_history(hist_key, market)
+            log("history", hist_key, len(fresh))
+            if fresh:
+                hist = fresh
+        if item.get("time") and not item.get("stale"):
+            hist = merge_history(hist, item["time"][:10], item.get("price"))
+        item["history"] = hist
+        return item
+
+    stocks = []
+    for s in stocks_cfg:
+        code = s["code"]
+        q = mis.get(code)
+        name = s["name"]
+        if q and q.get("name") and name == code:
+            name = q["name"]
+        item = {"code": code, "name": name, "market": s["market"]}
+        ysym = f"{code}.TW" if s["market"] == "tse" else f"{code}.TWO"
+        stocks.append(finish(item, q, old_stocks.get(code, {}), code, s["market"], ysym))
+
+    indices = [
+        finish({"code": "TAIEX", "name": "加權指數"}, mis.get("t00"), old_idx.get("TAIEX", {}),
+               "TAIEX", "tse", "^TWII"),
+        finish({"code": "TPEX", "name": "櫃買指數"}, mis.get("o00"), old_idx.get("TPEX", {}),
+               None, "otc", "^TWOII"),
+    ]
 
     try:
         fut = taifex_txf()
     except Exception as e:
         log("TAIFEX failed:", e)
         fut = None
+    prev_f = old_idx.get("TXF", {})
     if fut:
         fut["code"] = "TXF"
+        m = re.search(r"(\d)(\d{2})$", fut.get("name", ""))
+        fut["contract"] = f"{int(m.group(2))}月" if m else ""
+        fut["name"] = "台指期"
+        hist = prev_f.get("history") or []
+        if fut.get("time") and fut.get("session") == "日盤":
+            hist = merge_history(hist, fut["time"][:10], fut["price"])
+        fut["history"] = hist
         indices.insert(1, fut)
-    elif "TXF" in old_idx:
-        f = dict(old_idx["TXF"])
+    elif prev_f:
+        f = dict(prev_f)
         f["stale"] = True
         indices.insert(1, f)
 
@@ -296,6 +353,10 @@ def build_quotes(cfg):
 
 
 # ---------------------------------------------------------------- news
+NEWS_BLOCK = ("同學會", "爆料", "論壇", "PTT", "Ptt", "Dcard", "Mobile01", "痞客邦", "Facebook",
+              "YouTube", "Threads", "Instagram", "TikTok", "股市社團", "CMoney 股市", "討論")
+
+
 def google_news(query, limit):
     url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(query + " when:7d")
            + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant")
@@ -312,6 +373,8 @@ def google_news(query, limit):
             pub_iso = email.utils.parsedate_to_datetime(pub).astimezone(TZ).isoformat(timespec="minutes")
         except Exception:
             pub_iso = None
+        if len(title) < 10 or any(b in source for b in NEWS_BLOCK) or any(b in title for b in NEWS_BLOCK):
+            continue
         items.append({"title": title, "link": it.findtext("link"), "source": source, "time": pub_iso})
     items.sort(key=lambda x: x["time"] or "", reverse=True)
     seen, out = set(), []
@@ -331,7 +394,7 @@ def build_news(cfg):
     limit = cfg.get("news_per_topic", 15)
     topics = list(cfg.get("news_topics", []))
     for s in cfg["watchlist"]:
-        q = f"{s['name']} {s['code']}" if s["name"] != s["code"] else s["code"]
+        q = s.get("news_query") or (f"{s['name']} 股價" if s["name"] != s["code"] else s["code"])
         topics.append({"id": s["code"], "label": s["name"], "query": q})
     out = []
     for t in topics:
@@ -349,7 +412,7 @@ def main():
     cfg = json.loads((ROOT / "config.json").read_text("utf-8"))
     what = sys.argv[1:] or ["quotes", "news"]
     if "quotes" in what:
-        save_json("quotes.json", build_quotes(cfg))
+        save_json("quotes.json", build_quotes(cfg, force_history="history" in what))
     if "news" in what:
         save_json("news.json", build_news(cfg))
 

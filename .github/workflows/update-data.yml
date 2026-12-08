@@ -7,10 +7,12 @@ on:
     - cron: "*/10 1-5 * * 1-5"
     # 其他時間每小時（新聞、台指期夜盤）
     - cron: "17 * * * *"
+    # 每個交易日收盤後（台灣 14:37）重抓官方歷史收盤，補齊走勢
+    - cron: "37 6 * * 1-5"
   workflow_dispatch:
     inputs:
       what:
-        description: "要更新的項目（quotes / news / 兩者都填）"
+        description: "要更新的項目（quotes / news / history，可多個）"
         default: "quotes news"
 
 permissions:
@@ -32,7 +34,7 @@ jobs:
           python-version: "3.12"
 
       - name: 抓資料
-        run: python scripts/fetch.py ${{ github.event.inputs.what || 'quotes news' }}
+        run: python scripts/fetch.py ${{ github.event.inputs.what || (github.event.schedule == '37 6 * * 1-5' && 'quotes news history') || 'quotes news' }}
 
       - name: 寫回 repo
         run: |

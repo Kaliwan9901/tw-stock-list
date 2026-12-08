@@ -191,7 +191,7 @@ function quoteCard(s, isIndex){
   const rel = !isIndex ? topic(s.code) : null;
   return `<div class="card ${isOpen ? "open" : ""} ${s.stale ? "stale" : ""}" data-key="${esc(key)}">
     <div class="q">
-      <div><div class="nm">${esc(s.name)}</div><div class="cd num">${esc(s.code === "TXF" ? (s.symbol || "TXF") : s.code)}${badges}</div></div>
+      <div><div class="nm">${esc(s.name)}</div><div class="cd num">${esc(s.code === "TXF" ? "TXF " + (s.contract || "") : s.code)}${badges}</div></div>
       ${spark(s.history, colorOf(c))}
       <div class="px num ${cls(c)}"><b>${fmt(s.price, d)}</b><span>${sign(c)} ${fmt(Math.abs(c), d)} (${fmt(Math.abs(s.change_pct ?? 0), 2)}%)</span></div>
     </div>

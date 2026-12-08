@@ -1,14 +1,47 @@
 {
   "watchlist": [
-    { "code": "5904",   "name": "寶雅",          "market": "otc" },
-    { "code": "0050",   "name": "元大台灣50",     "market": "tse" },
-    { "code": "2330",   "name": "台積電",         "market": "tse" },
-    { "code": "00406A", "name": "00406A",         "market": "tse" },
-    { "code": "006208", "name": "富邦台50",       "market": "tse" }
+    {
+      "code": "5904",
+      "name": "寶雅",
+      "market": "otc",
+      "news_query": "寶雅"
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "market": "tse",
+      "news_query": "0050 元大台灣50"
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "market": "tse",
+      "news_query": "台積電 股價"
+    },
+    {
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "market": "tse",
+      "news_query": "00406A"
+    },
+    {
+      "code": "006208",
+      "name": "富邦台50",
+      "market": "tse",
+      "news_query": "006208 富邦台50"
+    }
   ],
   "news_topics": [
-    { "id": "market", "label": "台股盤勢", "query": "台股 加權指數" },
-    { "id": "futures", "label": "台指期", "query": "台指期" }
+    {
+      "id": "market",
+      "label": "台股盤勢",
+      "query": "台股 加權指數"
+    },
+    {
+      "id": "futures",
+      "label": "台指期",
+      "query": "台指期"
+    }
   ],
   "news_per_topic": 15
 }
