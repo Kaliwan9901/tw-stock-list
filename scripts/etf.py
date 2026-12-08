@@ -310,16 +310,18 @@ def price_temp_series(closes):
 def forward_stats(closes, temps, now_t, band=7.5):
     out = {}
     for h in (20, 60):
-        rets, dds = [], []
+        rets, dds, idx = [], [], []
         for i, t in enumerate(temps):
             if t is None or i + h >= len(closes) or abs(t - now_t) > band:
                 continue
+            idx.append(i)
             rets.append((closes[i + h] / closes[i] - 1) * 100)
             dds.append((min(closes[i + 1:i + h + 1]) / closes[i] - 1) * 100)
         if len(rets) >= 15:
             rs = sorted(rets)
             out[f"h{h}"] = {
                 "n": len(rets),
+                "episodes": 1 + sum(1 for a, b in zip(idx, idx[1:]) if b - a > 10),
                 "down_prob": round(100 * sum(1 for r in rets if r < 0) / len(rets)),
                 "avg": r2(st.mean(rets)), "median": r2(st.median(rets)),
                 "p10": r2(rs[int(len(rs) * 0.1)]), "p90": r2(rs[int(len(rs) * 0.9)]),
@@ -441,7 +443,7 @@ def build(cfg):
                           "note": "成分股加權本益比；12 倍以下偏便宜、24 倍以上偏貴（經驗區間）"})
         if fdates:
             comps.append({"key": "foreign", "name": "外資 20 日買賣超", "display": f"{f20:+,.0f} 億",
-                          "score": clamp(50 + f20 / 30),
+                          "score": clamp(50 + f20 / 60),
                           "note": "外資大買推升熱度，大賣代表資金退潮"})
         if m_chg is not None:
             comps.append({"key": "margin", "name": "融資 20 日增減", "display": f"{m_chg:+.1f}%",

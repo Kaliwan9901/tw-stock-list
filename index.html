@@ -76,6 +76,52 @@ nav button.on{color:var(--accent)}
 .empty{color:var(--muted);text-align:center;padding:30px 0;font-size:14px}
 .foot{color:var(--muted);font-size:11.5px;text-align:center;margin-top:18px;line-height:1.6}
 .stale{opacity:.6}
+
+/* ---- 0050 tab ---- */
+.hero{padding:14px}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end}
+.hero .t{font-weight:700;font-size:17px}.hero .s{font-size:12px;color:var(--muted)}
+.hero .bigp{font-size:28px;font-weight:750;text-align:right;line-height:1.1}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px;font-size:12px;color:var(--muted)}
+.kv b{display:block;color:var(--text);font-size:14.5px;font-weight:650}
+.thermo{padding:14px 14px 12px;text-align:center}
+.gauge{width:220px;height:124px;display:block;margin:0 auto}
+.tlabel{font-size:15px;font-weight:700;margin-top:-4px}
+.trend{display:inline-block;margin-top:8px;font-size:12.5px;padding:3px 10px;border-radius:99px;background:var(--chip);font-weight:600}
+.advice{margin-top:12px;text-align:left;background:var(--chip);border-radius:12px;padding:10px 12px}
+.advice b{font-size:16px}.advice p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.comp{padding:10px 14px;border-top:1px solid var(--line)}
+.comp:first-child{border-top:0}
+.comp .h{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600}
+.comp .n{font-size:12px;color:var(--muted);margin-top:2px}
+.bar{height:6px;border-radius:3px;background:var(--chip);margin-top:6px;position:relative;overflow:hidden}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
+.sig{display:flex;gap:10px;align-items:center;padding:9px 14px;border-top:1px solid var(--line);font-size:14.5px}
+.sig:first-child{border-top:0}
+.sig .dot{width:10px;height:10px;border-radius:50%;background:var(--line);flex:none}
+.sig.on .dot{background:#f97316;box-shadow:0 0 0 3px color-mix(in srgb,#f97316 25%,transparent)}
+.sig .d{margin-left:auto;font-size:12.5px;color:var(--muted);white-space:nowrap}
+.sig.on{font-weight:600}
+.statbox{padding:12px 14px;font-size:14px;line-height:1.6}
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.statgrid>div{background:var(--chip);border-radius:10px;padding:8px 10px;font-size:12.5px;color:var(--muted)}
+.statgrid b{display:block;font-size:18px;color:var(--text);margin:2px 0}
+.lv{display:flex;justify-content:space-between;padding:9px 14px;border-top:1px solid var(--line);font-size:14.5px}
+.lv:first-child{border-top:0}
+.lv span{color:var(--muted);font-size:13px}
+.wbar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:4px 0 10px}
+.ind .q{grid-template-columns:14px 1fr auto auto}
+.ind .sw{width:12px;height:12px;border-radius:3px}
+.ind .w{font-size:13px;color:var(--muted);text-align:right;min-width:56px}
+.ind .c{text-align:right;min-width:64px;font-weight:650;font-size:14.5px}
+table.cs{width:100%;border-collapse:collapse;font-size:13px}
+table.cs th{color:var(--muted);font-weight:500;text-align:right;padding:4px 2px;font-size:11.5px}
+table.cs td{text-align:right;padding:6px 2px;border-top:1px solid var(--line)}
+table.cs th:first-child,table.cs td:first-child{text-align:left}
+.note{font-size:12px;color:var(--muted);padding:6px 4px;line-height:1.55}
+.disc{font-size:12.5px;color:var(--muted);background:var(--chip);border-radius:12px;padding:10px 12px;margin:10px 0;line-height:1.55}
+.fbars{display:flex;align-items:center;gap:2px;height:60px;padding:0 14px 10px}
+.fbars i{flex:1;border-radius:2px;min-height:1px}
 </style>
 </head>
 <body>
@@ -99,24 +145,29 @@ nav button.on{color:var(--accent)}
     <div class="card news" id="market-news"></div>
   </section>
 
+  <section id="tab-etf" hidden>
+    <div id="etf"><div class="empty">載入中…</div></div>
+  </section>
+
   <section id="tab-news" hidden>
     <div class="chips" id="chips"></div>
     <div class="card news" id="news-list"></div>
   </section>
 
-  <div class="foot">資料來源：臺灣證交所 / 櫃買中心 MIS、期交所、Yahoo Finance、Google 新聞<br>
+  <div class="foot">資料來源：臺灣證交所 / 櫃買中心、期交所、Yahoo 股市、Google 新聞<br>
     由 GitHub Actions 定時更新，盤中約 10 分鐘一次，非即時報價，僅供參考</div>
 </main>
 
 <nav>
   <button data-tab="watch" class="on"><i>★</i>自選股</button>
   <button data-tab="market"><i>📈</i>大盤·台指期</button>
+  <button data-tab="etf"><i>🧭</i>0050 分析</button>
   <button data-tab="news"><i>📰</i>新聞</button>
 </nav>
 
 <script>
 const $ = s => document.querySelector(s);
-let Q = null, N = null, newsFilter = "all";
+let Q = null, N = null, E = null, etfNews = "outlook", newsFilter = "all";
 const open = new Set(JSON.parse(localStorage.getItem("open") || "[]"));
 const ranges = JSON.parse(localStorage.getItem("ranges") || "{}");
 
@@ -162,7 +213,7 @@ function spark(hist, color, w = 92, h = 34, n = 60, axis = false){
     const hs = hist.slice(-n);
     labels = `<text x="2" y="10" font-size="10" fill="var(--muted)">${fmt(max, dec(max))}</text>
       <text x="2" y="${h - 2}" font-size="10" fill="var(--muted)">${fmt(min, dec(min))}</text>
-      <text x="${w - 2}" y="${h - 2}" font-size="10" fill="var(--muted)" text-anchor="end">${hs[0][0].slice(5)} – ${hs[hs.length - 1][0].slice(5)}</text>`;
+      <text x="${w - 2}" y="${h - 2}" font-size="10" fill="var(--muted)" text-anchor="end">${(() => { const a = hs[0][0], b = hs[hs.length - 1][0], k = a.slice(0, 4) === b.slice(0, 4) ? 5 : 2; return a.slice(k) + " – " + b.slice(k); })()}</text>`;
   }
   return `<svg class="${axis ? "big" : "spark"}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
     <defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${color}" stop-opacity=".22"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient></defs>
@@ -240,20 +291,133 @@ function render(){
     } else list = topic(newsFilter)?.items || [];
     $("#news-list").innerHTML = newsItems(list, 60);
   }
+  if (E) renderEtf();
 }
 
 async function load(){
   $("#reload").classList.add("spin");
   const t = Date.now();
   try {
-    const [q, n] = await Promise.all([
+    const [q, n, e] = await Promise.all([
       fetch("data/quotes.json?t=" + t, {cache: "no-store"}).then(r => r.ok ? r.json() : null).catch(() => null),
       fetch("data/news.json?t=" + t, {cache: "no-store"}).then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch("data/etf0050.json?t=" + t, {cache: "no-store"}).then(r => r.ok ? r.json() : null).catch(() => null),
     ]);
-    if (q) Q = q; if (n) N = n;
+    if (q) Q = q; if (n) N = n; if (e) E = e;
     if (!Q && !N) $("#upd").textContent = "尚無資料";
     render();
   } finally { $("#reload").classList.remove("spin"); }
+}
+
+// ------------------------------------------------------------------ 0050 tab
+const IND_COLORS = ["#6366f1","#0ea5e9","#14b8a6","#f59e0b","#ec4899","#8b5cf6","#84cc16","#f97316","#64748b","#06b6d4","#a855f7","#eab308"];
+const heat = v => v >= 75 ? "#ef4444" : v >= 60 ? "#f97316" : v >= 40 ? "#a3a3a3" : v >= 25 ? "#38bdf8" : "#3b82f6";
+const pct = (v, d = 2) => v == null ? "—" : (v > 0 ? "+" : "") + fmt(v, d) + "%";
+
+function gauge(score){
+  const a = Math.PI * (1 - score / 100), cx = 110, cy = 110, r = 88;
+  const x = cx + r * Math.cos(a), y = cy - r * Math.sin(a);
+  const seg = (s0, s1, c) => {
+    const a0 = Math.PI * (1 - s0 / 100), a1 = Math.PI * (1 - s1 / 100);
+    return `<path d="M${cx + r * Math.cos(a0)} ${cy - r * Math.sin(a0)} A${r} ${r} 0 0 1 ${cx + r * Math.cos(a1)} ${cy - r * Math.sin(a1)}" stroke="${c}" stroke-width="16" fill="none" opacity=".9"/>`;
+  };
+  return `<svg class="gauge" viewBox="0 0 220 124">
+    ${seg(0,24.5,"#3b82f6")}${seg(25.5,39.5,"#38bdf8")}${seg(40.5,59.5,"#a3a3a3")}${seg(60.5,74.5,"#f97316")}${seg(75.5,100,"#ef4444")}
+    <line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="var(--text)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="${cx}" cy="${cy}" r="6" fill="var(--text)"/>
+    <text x="${cx}" y="${cy - 26}" text-anchor="middle" font-size="34" font-weight="800" fill="var(--text)" class="num">${score}</text>
+    <text x="14" y="122" font-size="11" fill="var(--muted)">冷</text><text x="206" y="122" font-size="11" fill="var(--muted)" text-anchor="end">熱</text>
+  </svg>`;
+}
+
+function renderEtf(){
+  const el = $("#etf");
+  if (!E) { el.innerHTML = `<div class="empty">尚無資料</div>`; return; }
+  const f = E.etf || {}, th = E.thermo, st = E.stats || {}, h = [];
+  const c = f.change ?? 0;
+  h.push(`<div class="card hero"><div class="row">
+      <div><div class="t">元大台灣50</div><div class="s num">0050 · 更新 ${hhmm(E.updated)}</div></div>
+      <div class="num ${cls(c)}"><div class="bigp">${fmt(f.price, 2)}</div><div style="text-align:right;font-weight:600;font-size:13.5px">${sign(c)} ${fmt(Math.abs(c), 2)} (${fmt(Math.abs(f.change_pct ?? 0), 2)}%)</div></div>
+    </div>
+    ${f.history ? `<div style="margin-top:8px">${spark(f.history, colorOf(f.ret_1y ?? 0), 320, 150, 250, true)}</div>` : ""}
+    <div class="kv num"><div>本益比<b>${f.pe ? fmt(f.pe, 1) + " 倍" : "—"}</b></div><div>殖利率<b>${f.yield != null ? fmt(f.yield, 2) + "%" : "—"}</b></div>
+      <div>近一年<b class="${cls(f.ret_1y)}">${pct(f.ret_1y, 1)}</b></div><div>RSI<b>${f.rsi ?? "—"}</b></div></div>
+  </div>`);
+
+  if (th) {
+    h.push(`<h2>市場溫度計（加權指數）</h2><div class="card thermo">${gauge(th.score)}
+      <div class="tlabel" style="color:${heat(th.score)}">${esc(th.label)}</div>
+      ${E.trend ? `<div class="trend">${esc(E.trend.label)}</div><div class="note" style="text-align:center">${esc(E.trend.desc)}</div>` : ""}
+      ${E.advice ? `<div class="advice"><b>參考做法：${esc(E.advice.title)}</b><p>${esc(E.advice.text)}</p></div>` : ""}
+    </div>`);
+    h.push(`<h2>溫度怎麼算</h2><div class="card">${th.components.map(x => `<div class="comp">
+      <div class="h"><span>${esc(x.name)}</span><span class="num">${esc(x.display)} · <span style="color:${heat(x.score)}">${x.score}</span></span></div>
+      <div class="bar"><i style="width:${x.score}%;background:${heat(x.score)}"></i></div>
+      <div class="n">${esc(x.note)}</div></div>`).join("")}</div>`);
+  }
+
+  if (E.signals) {
+    const on = E.signals.filter(s => s.on).length;
+    h.push(`<h2>回檔風險訊號 · ${on}/${E.signals.length} 亮燈</h2><div class="card">${E.signals.map(s => `<div class="sig ${s.on ? "on" : ""}">
+      <span class="dot"></span><span>${esc(s.name)}</span><span class="d num">${esc(s.desc)}</span></div>`).join("")}</div>`);
+  }
+
+  if (st.h20) {
+    const box = (k, lab) => st[k] ? `<div>${lab}後下跌機率<b class="num">${st[k].down_prob}%</b>平均 ${pct(st[k].avg, 1)} · 中位 ${pct(st[k].median, 1)}<br>最差 10%：${pct(st[k].p10, 1)}<br>期間平均最大回檔 ${pct(st[k].avg_dd, 1)}</div>` : "";
+    h.push(`<h2>歷史上溫度相近時，之後怎麼走？</h2><div class="card statbox">
+      過去 ${st.years} 年中，價格溫度與現在（${st.temp_price}）相差 ±${st.band} 以內的交易日共 ${st.h20.n} 天（約 ${st.h20.episodes} 段不同行情），之後加權指數的表現：
+      <div class="statgrid">${box("h20", "20 個交易日（約 1 個月）")}${box("h60", "60 個交易日（約 1 季）")}</div>
+      <div class="note" style="padding:8px 0 0">這只是歷史統計，樣本段數少時參考價值有限；不代表未來一定這樣走，也無法得知確切下跌的時間點。</div></div>`);
+  }
+
+  if (E.levels) {
+    const p = E.taiex?.price;
+    h.push(`<h2>關鍵價位（加權指數 ${fmt(p, 0)}）</h2><div class="card">${E.levels.map(l => `<div class="lv num"><span>${esc(l.name)}</span>
+      <div>${fmt(l.value, 0)} <span class="${cls(p - l.value)}">${p && l.value ? pct((p / l.value - 1) * 100, 1) : ""}</span></div></div>`).join("")}
+      <div class="note" style="padding:8px 14px 10px">跌破月線是短線轉弱、跌破季線是中期轉弱、跌破年線是長線轉弱的常見觀察點。</div></div>`);
+  }
+
+  if (E.flows && E.flows.foreign_series?.length) {
+    const fs = E.flows.foreign_series, mx = Math.max(...fs.map(x => Math.abs(x[1]))) || 1;
+    h.push(`<h2>資金動向</h2><div class="card"><div class="kv num" style="padding:12px 14px 6px;margin:0;grid-template-columns:repeat(3,1fr)">
+      <div>外資 5 日<b class="${cls(E.flows.foreign_5d)}">${fmt(E.flows.foreign_5d, 0)} 億</b></div>
+      <div>外資 20 日<b class="${cls(E.flows.foreign_20d)}">${fmt(E.flows.foreign_20d, 0)} 億</b></div>
+      <div>融資 20 日<b>${pct(E.flows.margin_chg20, 1)}</b></div></div>
+      <div class="fbars">${fs.map(x => `<i title="${x[0]} ${x[1]}" style="height:${Math.max(2, Math.abs(x[1]) / mx * 100)}%;background:${colorOf(x[1])};align-self:${x[1] >= 0 ? "flex-end" : "flex-start"}"></i>`).join("")}</div>
+      <div class="note" style="padding:0 14px 10px">長條：近 ${fs.length} 個交易日外資買賣超（紅＝買超、綠＝賣超）</div></div>`);
+  }
+
+  if (E.industries?.length) {
+    const inds = E.industries;
+    h.push(`<h2>0050 產業權重與今日表現</h2>
+      <div class="wbar">${inds.map((d, i) => `<i style="width:${d.weight}%;background:${IND_COLORS[i % IND_COLORS.length]}"></i>`).join("")}</div>
+      ${inds.map((d, i) => {
+        const key = "ind" + d.id, isOpen = open.has(key), tp = (E.news?.topics || []).find(t => t.id === key);
+        return `<div class="card ind ${isOpen ? "open" : ""}" data-key="${key}"><div class="q">
+          <span class="sw" style="background:${IND_COLORS[i % IND_COLORS.length]}"></span>
+          <div><div class="nm" style="font-size:15.5px">${esc(d.name)}</div><div class="cd">${d.stocks.length} 檔 · ${d.stocks.slice(0, 3).map(s => esc(s.name)).join("、")}</div></div>
+          <div class="w num">${fmt(d.weight, 1)}%</div>
+          <div class="c num ${cls(d.change_pct)}">${pct(d.change_pct)}</div></div>
+          <div class="detail"><table class="cs num"><tr><th>股票</th><th>權重</th><th>股價</th><th>漲跌</th><th>本益比</th><th>殖利%</th></tr>
+            ${d.stocks.map(s => `<tr><td>${esc(s.name)} <span style="color:var(--muted);font-size:11px">${esc(s.code)}</span></td>
+              <td>${fmt(s.weight, 2)}%${s.est ? "*" : ""}</td><td>${fmt(s.price, s.price >= 1000 ? 0 : s.price >= 100 ? 1 : 2)}</td>
+              <td class="${cls(s.change_pct)}">${pct(s.change_pct)}</td><td>${s.pe ? fmt(s.pe, 1) : "—"}</td><td>${s.yield != null ? fmt(s.yield, 2) : "—"}</td></tr>`).join("")}
+          </table>
+          ${tp ? `<h2 style="margin:14px 0 2px">${esc(d.name)} 產業新聞</h2><div class="news">${newsItems(tp.items, 6)}</div>` : ""}
+          </div></div>`;
+      }).join("")}
+      <div class="note">${esc(E.meta?.constituents_note || "")} 標 * 為估算權重。${E.meta?.industry_weight_date ? "產業權重資料日：" + esc(E.meta.industry_weight_date) : ""}</div>`);
+  }
+
+  const macro = (E.news?.topics || []).filter(t => t.kind === "macro");
+  if (macro.length) {
+    if (!macro.find(t => t.id === etfNews)) etfNews = macro[0].id;
+    h.push(`<h2>大局與未來趨勢新聞</h2>
+      <div class="chips" style="position:static">${macro.map(t => `<button data-etf="1" data-id="${esc(t.id)}" class="${t.id === etfNews ? "on" : ""}">${esc(t.label)}</button>`).join("")}</div>
+      <div class="card news">${newsItems(macro.find(t => t.id === etfNews).items, 10)}</div>`);
+  }
+  h.push(`<div class="disc">⚠️ ${esc(E.disclaimer || "僅供參考，不構成投資建議。")}</div>`);
+  el.innerHTML = h.join("");
 }
 
 document.addEventListener("click", e => {
@@ -266,6 +430,7 @@ document.addEventListener("click", e => {
   const rb = e.target.closest(".range button");
   if (rb) { ranges[rb.parentElement.dataset.key] = +rb.dataset.n; localStorage.setItem("ranges", JSON.stringify(ranges)); render(); return; }
   const chip = e.target.closest(".chips button");
+  if (chip && chip.dataset.etf) { etfNews = chip.dataset.id; renderEtf(); return; }
   if (chip) { newsFilter = chip.dataset.id; render(); return; }
   const q = e.target.closest(".q");
   if (q) {
