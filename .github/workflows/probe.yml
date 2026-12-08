@@ -4,6 +4,8 @@ on:
     inputs:
       urls:
         default: ""
+      keys:
+        default: "2330"
 jobs:
   p:
     runs-on: ubuntu-latest
@@ -12,3 +14,4 @@ jobs:
       - run: python3 scripts/probe.py
         env:
           URLS: ${{ github.event.inputs.urls }}
+          KEYS: ${{ github.event.inputs.keys }}

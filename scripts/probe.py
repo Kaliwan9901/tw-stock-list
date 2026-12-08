@@ -9,7 +9,10 @@ for u in urls:
         b = fetch.http_get(u, timeout=25)
         t = b.decode("utf-8", "replace")
         print("@@@", len(b), t[:600].replace("\n", " "))
-        i = t.find("2330")
-        print("@@@ 2330:", t[max(0, i-300):i+500].replace("\n", " ") if i >= 0 else "none")
+        import re
+        for k in os.environ.get("KEYS", "2330").split(","):
+            idx = [m.start() for m in re.finditer(re.escape(k), t)][:3]
+            for i in idx:
+                print("@@@", k, ":", t[max(0, i-250):i+450].replace("\n", " "))
     except Exception as e:
         print("@@@ ERR", e)
