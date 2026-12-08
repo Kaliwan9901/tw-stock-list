@@ -427,11 +427,15 @@ def build_news(cfg):
 
 def main():
     cfg = json.loads((ROOT / "config.json").read_text("utf-8"))
-    what = sys.argv[1:] or ["quotes", "news"]
+    what = sys.argv[1:] or ["quotes", "news", "etf"]
     if "quotes" in what:
         save_json("quotes.json", build_quotes(cfg, force_history="history" in what))
     if "news" in what:
         save_json("news.json", build_news(cfg))
+    if "etf" in what:
+        import etf
+        cfg["_what"] = what
+        save_json("etf0050.json", etf.build(cfg))
 
 
 if __name__ == "__main__":
