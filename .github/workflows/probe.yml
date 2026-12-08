@@ -9,4 +9,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/probe.py ${{ github.event.inputs.urls }}
+      - run: python3 scripts/probe.py
+        env:
+          URLS: ${{ github.event.inputs.urls }}
