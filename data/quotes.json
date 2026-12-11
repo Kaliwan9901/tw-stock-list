@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-11T09:37:10+08:00",
+ "updated": "2026-12-11T23:55:43+08:00",
  "stocks": [
   {
    "code": "5904",
    "name": "寶雅",
    "market": "otc",
-   "price": 69.1,
+   "price": 67.5,
    "prev_close": 70.5,
    "open": 70.0,
    "high": 70.3,
-   "low": 68.6,
-   "volume": 497.0,
+   "low": 67.3,
+   "volume": 2017.0,
    "limit_up": 77.5,
    "limit_down": 63.5,
-   "time": "2026-12-11T09:36:05+08:00",
+   "time": "2026-12-11T14:30:00+08:00",
    "source": "TWSE MIS",
    "history": [
     [
@@ -518,25 +518,25 @@
     ],
     [
      "2026-12-11",
-     69.1
+     67.5
     ]
    ],
-   "change": -1.4,
-   "change_pct": -1.99
+   "change": -3.0,
+   "change_pct": -4.26
   },
   {
    "code": "0050",
    "name": "元大台灣50",
    "market": "tse",
-   "price": 86.6,
+   "price": 86.15,
    "prev_close": 91.1,
    "open": 87.45,
    "high": 87.65,
-   "low": 86.55,
-   "volume": 111832.0,
+   "low": 85.7,
+   "volume": 338925.0,
    "limit_up": 100.2,
    "limit_down": 82.0,
-   "time": "2026-12-11T09:36:44+08:00",
+   "time": "2026-12-11T14:30:00+08:00",
    "source": "TWSE MIS",
    "history": [
     [
@@ -1069,11 +1069,11 @@
     ],
     [
      "2026-12-11",
-     86.6
+     86.15
     ]
    ],
-   "change": -4.5,
-   "change_pct": -4.94
+   "change": -4.95,
+   "change_pct": -5.43
   },
   {
    "code": "2330",
@@ -1082,12 +1082,12 @@
    "price": 2010.0,
    "prev_close": 2110.0,
    "open": 2010.0,
-   "high": 2030.0,
-   "low": 2010.0,
-   "volume": 10041.0,
+   "high": 2035.0,
+   "low": 2000.0,
+   "volume": 32658.0,
    "limit_up": 2320.0,
    "limit_down": 1900.0,
-   "time": "2026-12-11T09:36:55+08:00",
+   "time": "2026-12-11T14:30:00+08:00",
    "source": "TWSE MIS",
    "history": [
     [
@@ -1630,15 +1630,15 @@
    "code": "00406A",
    "name": "主動中信台灣收益",
    "market": "tse",
-   "price": 6.12,
+   "price": 6.05,
    "prev_close": 6.56,
    "open": 6.24,
    "high": 6.25,
-   "low": 6.11,
-   "volume": 473117.0,
+   "low": 6.05,
+   "volume": 1336654.0,
    "limit_up": 7.21,
    "limit_down": 5.91,
-   "time": "2026-12-11T09:36:34+08:00",
+   "time": "2026-12-11T14:30:00+08:00",
    "source": "TWSE MIS",
    "history": [
     [
@@ -2139,25 +2139,25 @@
     ],
     [
      "2026-12-11",
-     6.12
+     6.05
     ]
    ],
-   "change": -0.44,
-   "change_pct": -6.71
+   "change": -0.51,
+   "change_pct": -7.77
   },
   {
    "code": "006208",
    "name": "富邦台50",
    "market": "tse",
-   "price": 195.1,
+   "price": 193.7,
    "prev_close": 205.65,
    "open": 198.05,
    "high": 198.05,
-   "low": 194.95,
-   "volume": 2400.0,
+   "low": 193.15,
+   "volume": 9255.0,
    "limit_up": 226.2,
    "limit_down": 185.1,
-   "time": "2026-12-11T09:36:54+08:00",
+   "time": "2026-12-11T14:30:00+08:00",
    "source": "TWSE MIS",
    "history": [
     [
@@ -2690,23 +2690,23 @@
     ],
     [
      "2026-12-11",
-     195.1
+     193.7
     ]
    ],
-   "change": -10.55,
-   "change_pct": -5.13
+   "change": -11.95,
+   "change_pct": -5.81
   }
  ],
  "indices": [
   {
    "code": "TAIEX",
    "name": "加權指數",
-   "price": 37017.9,
+   "price": 36814.39,
    "prev_close": 38880.12,
    "open": 37758.85,
    "high": 37758.85,
-   "low": 37017.9,
-   "time": "2026-12-11T09:36:00+08:00",
+   "low": 36743.82,
+   "time": "2026-12-11T13:33:00+08:00",
    "source": "TWSE MIS",
    "history": [
     [
@@ -3239,23 +3239,23 @@
     ],
     [
      "2026-12-11",
-     37017.9
+     36814.39
     ]
    ],
-   "change": -1862.22,
-   "change_pct": -4.79
+   "change": -2065.73,
+   "change_pct": -5.31
   },
   {
    "name": "台指期",
-   "symbol": "TXFL6-F",
-   "session": "日盤",
-   "price": 37002.0,
-   "prev_close": 38968.0,
-   "open": 37500.0,
-   "high": 37584.0,
-   "low": 36932.0,
-   "volume": 21492.0,
-   "time": "2026-12-11T09:37:07+08:00",
+   "symbol": "TXFL6-M",
+   "session": "夜盤",
+   "price": 37171.0,
+   "prev_close": 36522.0,
+   "open": 36659.0,
+   "high": 37203.0,
+   "low": 36180.0,
+   "volume": 33509.0,
+   "time": "2026-12-11T23:55:42+08:00",
    "source": "TAIFEX",
    "code": "TXF",
    "contract": "12月",
@@ -3273,18 +3273,18 @@
      37002.0
     ]
    ],
-   "change": -1966.0,
-   "change_pct": -5.05
+   "change": 649.0,
+   "change_pct": 1.78
   },
   {
    "code": "TPEX",
    "name": "櫃買指數",
-   "price": 291.7,
+   "price": 290.7,
    "prev_close": 310.27,
    "open": 306.38,
    "high": 306.38,
-   "low": 291.7,
-   "time": "2026-12-11T09:36:00+08:00",
+   "low": 289.47,
+   "time": "2026-12-11T13:33:00+08:00",
    "source": "TWSE MIS",
    "history": [
     [
@@ -3301,11 +3301,11 @@
     ],
     [
      "2026-12-11",
-     291.7
+     290.7
     ]
    ],
-   "change": -18.57,
-   "change_pct": -5.99
+   "change": -19.57,
+   "change_pct": -6.31
   }
  ]
 }
