@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:06:12+08:00",
+ "updated": "2026-12-20T02:22:36+08:00",
  "stocks": [
   {
    "code": "5904",
@@ -3330,8 +3330,7 @@
     ]
    ],
    "change": 220.0,
-   "change_pct": 0.57,
-   "stale": true
+   "change_pct": 0.57
   },
   {
    "code": "TPEX",
