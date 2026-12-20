@@ -1,21 +1,15 @@
 {
- "updated": "2026-12-20T08:54:31+08:00",
+ "updated": "2026-12-20T14:14:50+08:00",
  "topics": [
   {
    "id": "market",
    "label": "台股盤勢",
    "items": [
     {
-     "title": "外資撤離87.3億！國家隊反手進場「記憶體雙雄」逾4千張 再追加廣達、欣興、技嘉",
-     "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNd0xOc2dRR3k5V0pyanZEN0dyLWthRXlxSFJXUE1HR3c3LXlzdWg2ODBBQmdZWE13eS1xVlJBWThra1QyaWhkTVUycm8tWlhXa05LQm4wQTliams0OE12eWcxZ3g3YlRmbmotYVZQTy1JZEoyb2pMY19fcEVZUHVMT3FuWFJOQUZmaEZDVXA2RkNyYkUwNGxBdXYzTkZ1MjRVQlF4aTJZak5xbmo1RUpiclF1SUgzQ2Q2Qlk3enNmbUYtTkw2b29SdS05X3hNOHJSV0JtbXJMb0R6Y1NpcUxfaWJudTJsWXEzajZSSGFNYWQ2MFN1YjZtbF9Uc2t3Rlp2czhIS0tzRWViNFpQTG5SYTl6Y0R0Z04xNk1yVld2S0l3QXF2aU5PT05rM2E0VnMtdkJtLUZJRC1QY2QyTmdfWFUyMnZZVGgyV0dOdExzdi1ERDM1dXc?oc=5",
-     "source": "Yahoo股市",
-     "time": "2026-12-19T12:09+08:00"
-    },
-    {
-     "title": "台股閃現39K後急墜！國家隊砸2億輸血「小台積電」 反手狂掃「這檔」破2.7萬張",
-     "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQRzQ3NzN2OElhSXhtQkxsWlI2bmw5Zzc1b1F5d0JVZS10di1NVXpqUFVhTjNMeVlCSmN2amFKYklqMVFBTWRmT21UZ2RSUUFxdllPRUtjMDdYaUFKWGREM2JwSWZ4U1I0eE9TeTZKTXZrSlZoUlpad2dXcDJHTW92Ymo0dmxPMzBuU3paM09UbzJaUGRQVER2STQwX0NWV0l6b19lZUEzVnJXdkczZGEzTEVEZ3dfcnY2VXVRdDJtY05lMkJsVnkzX2hOMExvcUUxZVV5N0tYWGkwT241bkdtNUxzU3pseFMzNkNGU1RGVUFsekhDTkE5d28wRnRaVmFHcWhBYnptU3BfSjR2eGtwMmJQdjNJNVR4MG9DSW9ic3F5cnlpbUR6MjV4b3pFbG1YTlREQURJQUE1T1dYbkQ3dDZHZHpha01QLW16cEhTQ2E2MGNvcWZ4RnA2dFROaEhfOXgyeDlTVTJZcEZqaUg0QV9CX2h2amZBTG5GU2xMYVNmeF9oblE?oc=5",
-     "source": "Yahoo股市",
-     "time": "2026-12-19T10:43+08:00"
+     "title": "【1218台股盤前】強彈1400點收復十日線，後續緊盯月線攻防！投信買超169億元力挺，策略鎖定富時指數入選股【台塑】【玉晶光】【統一證】｜豐雲學堂2026 年 12 月",
+     "link": "https://news.google.com/rss/articles/CBMi0wVBVV95cUxPR20wZU1pZjF0TzFnQ3gtcFVSMjRDQk9BN2pibjJ3c1d3OW9QRFh5RjZlWmhFdDZiN0FOVXdMVm9DRUgyekJibUxIWTFOZzZKN2JUbU9FRGJFUVNVY2hsNEhZTllVMDJ6Vnk4R2hKeUd6T05JNlBGLUF0UzA2WlhpeW1YOW9jZUVCUzY3RmxDUXhKWnR6Nl81aGlsdDF1NEJhRmpHQjh6RVpWZHp4eHdBU3prY2dOc0lTQWZETzZ3NzlEZ1hnMGNaU0pNNWs1OXo3Y1A5VjN6aFYtRlBtY3FiTUVwSWFPUWJsX2MxbVZtM1NOdmdhWkd0Qm00MmRiVGllUHRMSEN5dmhhcjU4NURlU1NUV3R6anVQYWJkZjFrSmVqbGNZMFRoT0pWM3l3c2s4aVN2aWx2UnJHUUh6VW1naDhkR3dXVkVDQmk0X2R0X2xXZXN1MlJPdV9ORm1TbW54VWFnbWVBZ1NRUU5vX0UzS2Fad0ljODhBYzRyVXpTWlFvWlNiWGh5UFFxSVJ0VXByREMxMElOdVhnLWNhYm9NUk5PX2dNRnVkSUw2c0tCNmdQVUM0ZzdQT29QbWhqem5HYktrUlFTVXR3c3J4YzhidUtNcUx4bnBxUUkyRnZfbUVuUk1UdHpSLXVTMVowQTVHLUxWRy1BdzJCVmpkdUJDMzY3ZFVLZVNSV0R5UzRLUGdneTR0TUhGcGthemtmVFN5VkYtTXNMb21wOEVwdW1wY3ZXd0FHcEFnUmVMMGdaWkJhMWJSSFRDckZHYWpKTWdKaDUyLUw5YUlvZWlqS2dLa01RUWhMcENCSVV2ckFmQk5pSWUxVnRoSnU2RzhYNFh1ZF9GeGhwX3M3bG01UnVSUUlXUjBLU2RWVmt0VGhobXNJTURxUUhfem9rNkd2alllMmg3eGZuV1ByVjhrdXNpZ3NGaFBfYl9GSWRSNDAtVUZ6bTA?oc=5",
+     "source": "永豐金證券",
+     "time": "2026-12-19T15:59+08:00"
     },
     {
      "title": "【12/18 台股收盤】漲逾千點後回吐 85%，記憶體與 PCB 材料重挫",
@@ -24,10 +18,10 @@
      "time": "2026-12-18T15:22+08:00"
     },
     {
-     "title": "盤中速報 - 櫃買市場加權指數上漲7.74點至311.36點，漲幅2.55%",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vemFGRExZUnFJalpsODNSeXltY2F5cU1ZdktZclkzOUFuakN5VzZRbDRKUkllNFhIRXRsZlhDNWRfd0pSLUl2SjVvSjEwV2s?oc=5",
-     "source": "鉅亨網",
-     "time": "2026-12-18T09:00+08:00"
+     "title": "台股39K曇花一現衰回均線！「正2教兩強」上揚噴109萬 瑤池金母退回20元轟25萬張",
+     "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPYkFrbmNhMmlmaHpUeDl2cHUzU1dTN1ZEaVVhWVZGcWNCYjlJUTVBdkhGMDFldTZjSVFUQkt3YXp6X3pTYVlYdUlJcEVINWxMYXVBczRhU29YMGYtUklFNmE5VHc4cEFRSXZ1NnQwOEhsZms0cGNMbHY0X2JxTTAtTUVuSWZTeHhvSFd5cklxdlViQktIaWxJMndrMlVrb1F3eTB5SkdHN3BzdnhUVWdaRzVKNk5yd0FYWEJXVlJ1VWxlS1ZEazktektERDFVMS02Z2ZiZ1RkLURHbmlJQW9EcHdURW04MTBaSzlXVEpRd3dnemVvS3diaTRGdGtFMmdBX1hEMy1wbFhrS0RvamJSX0RVbm5KUlUtQUZRT253MVp0TVRIUGFabDN0SnVoTF9qQkROR1AybS1XdHR4T0UzVzZ3Ylk5eW85OUZqVGRMejJxTk5EN18tZ2p4M1R6Zks1WU5uNmxVbVlyNVBjWEZJZzBMTi1TLVJFN1lrZFU2QXNib3lVYklHZ1BpZnFEYkVxLWZhb2NrdHhhUkRNVUd1Y2xKUkZJNWQxemg5S1ZadDhndW8?oc=5",
+     "source": "Yahoo股市",
+     "time": "2026-12-18T13:01+08:00"
     },
     {
      "title": "【12/17 台股收盤】為什麼大漲 1,400 點？台積電漲 70 元",
@@ -72,6 +66,12 @@
      "time": "2026-12-16T17:25+08:00"
     },
     {
+     "title": "群益臺灣加權正2(00685L)成分股、持股明細總覽",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xSVE4Z0Y5di1fOUprVXNFLVB0UFZNbGV5TEgyOGlsaXVMTER5N0JvdjhJS2hOQ2Vfd01HN2t5eHBMajh0aVRFOTJIYlI?oc=5",
+     "source": "口袋證券",
+     "time": "2026-12-16T16:00+08:00"
+    },
+    {
      "title": "台股殺千點！早盤狂瀉失守35K 台積電跌破2000元最低至1960元",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DajUzbGdxY0ZUR3k3ZjVPUVVabzd5aExYYVE2TUgxSjlfYnZkSVFVbXlqLWV6RERCZHdycl9YNmI5ZmxKMGJQU3pRXzlOSWVpVUM3OWNua25EaUlCWmtQRTU5d2lTUlpZa3FDZHBGZC1Tb3Vyb2hibGx2TQ?oc=5",
      "source": "財訊",
@@ -102,10 +102,10 @@
    "label": "台指期",
    "items": [
     {
-     "title": "台股開啟大反攻！法人點名啟碁、威剛等14檔下週領軍",
-     "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQX0RpRkt6NlRMOV9mWkhMZGN5MmNmcE5IdFE0cUp4d28zN0JDRnM2bkwyYlhXdW1UMm5xb2FsV0NPZzNGWXJFTHVGX0Vsb29JQTlld0xkeERxZlJpYzRwY0lBb0VqOEFDT3FkbDVIRElELWhzYmstajA2UTYzNHV2XzNDZlZ3NUpWMS1fT2l2SHowRUFHN3VIZi1lU0Z0MWFVSklfeV9PYzNoLU1fLXNfRUs1MEdIdnhIeUM1NEk5UGtSbW1aNlJFbWh3ZzRmeVBvTmZSWVJJOTRYN2pQNmpTNnhvbWxnWUFpeWpzSVZDSC1mcVdkZHFvWkNZSnpUenE1bVUzVHUwemc5ZnBzRGVWWTBRQUtHRHhnYW93REtnT0FLXzhLOTBPd21DaVp4RWo1WUdQdG1oTzlVX0Q3dnhheE10am5meUJyOEM1UkNyYXVidnl1?oc=5",
-     "source": "Yahoo新聞",
-     "time": "2026-12-19T20:30+08:00"
+     "title": "台指期出現一盤雙千點行情，控價訊號如何判讀？",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fTVBIWG9jUjlaa1pPMEJqa1ZnZlNqc1RfZ0lGbGtOaTVWWUJITFdUU2VVaU1xRXpyYVhpU3BJMU5CZXd4MS1xb0JLS2ZpWGtKSS1SRWNpUWd4ZFp1MW8zbENkV0hYXzhlLTFMSHMzakdfaS1uQkpBWjNISQ?oc=5",
+     "source": "CMoney",
+     "time": "2026-12-20T08:00+08:00"
     },
     {
      "title": "台股挑戰4萬點在即！台指期夜盤大漲千點、特斯拉飆4.55% 財經專家嗨喊：五萬點雞排加珍奶",
@@ -204,6 +204,12 @@
      "time": "2026-12-20T08:10+08:00"
     },
     {
+     "title": "免費精品LINE貼圖來襲卡地亞小美洲豹可愛爆擊| ET Fashion",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mWnJ3WmM2cW00TG9wbXMwZEtyRHpnTkVqRnZCclFLWWNER3VPQVlHZmxZQUttSDJiRWg0bEtkTTNtdHRVbi0tM0c1Y2pZbmxXa0F3NzNxVGtBYkVpZHc?oc=5",
+     "source": "ETtoday新聞雲",
+     "time": "2026-12-20T08:10+08:00"
+    },
+    {
      "title": "梵克雅寶蝶舞冬季花園- 時尚消費- 中國時報",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YSnV5dWVlNDVoVkN5Z0FaZFRiLWtNU2d5ZERtMXZ4Zjkxa1RNblZSQWZ3dUhVeU5YUE1MdW03YVliT1hsWURnZEl3aHAxMG5mWWo0UmhNT18tVGR4WWlIY0UzMjZNaW9Va0lJ?oc=5",
      "source": "中時新聞網",
@@ -280,12 +286,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MbFFwYjVNWWpyNDJpUkVvV2lHRnhrZ1N2aHVmbFB0MWdJdjdvcTFwbjk3aV9qMk1XNVlENW4yVDBLVEZRSzlqV2JkOUh4ZHhzLXhQNEdTaGdPLVNmNGc?oc=5",
      "source": "Marie Claire 美麗佳人",
      "time": "2026-12-17T17:07+08:00"
-    },
-    {
-     "title": "週四(17日)外資券商主要進出上櫃個股(二)",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSUxvUl9JRHhCSXRfa3pHR1R3Y01zaGRITVd4Z2R2NEd2THV4RTkySFpEWkpaVl81dUNxampIRzZaS2N1a1BKcnE3M1ZTQWtXOTVQLUNNc1hTWlpyMUJjNWhWRHlYaE1GSDluVDB3OW9HemlKSUZGSm4xTTJuS1E5WXo0aFJ3TFM0?oc=5",
-     "source": "富聯網",
-     "time": "2026-12-17T16:03+08:00"
     }
    ]
   },
@@ -294,16 +294,40 @@
    "label": "元大台灣50",
    "items": [
     {
+     "title": "006208拍板分割 最後交易日曝光！同追台灣50指數 比0050更省嗎",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GYmhWN3VETXg3OGFNWDlab3BVMjJJdFR0X0FYc0RtQmFPeWJRaTFEQVNNSXF2REh4Z2pEM2ZaanBGRDg4aFByRXozZw?oc=5",
+     "source": "三立新聞",
+     "time": "2026-12-20T11:25+08:00"
+    },
+    {
+     "title": "0050輸了？最新定期定額榜單曝光",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XMnBVUTRselRETzB6a29ZbWthb3YyUGVMQzVORzU3ajBOX2pfNW1tSjRXczVWSERuWXNtbXlEQTFETmVBdlE4RGhIRWpmSUMtRVlobjltMA?oc=5",
+     "source": "東森新聞",
+     "time": "2026-12-20T10:59+08:00"
+    },
+    {
+     "title": "買0050放10年！股海老牛試算：多做1事「市值竟高203萬」 雪球滾起來",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNN2hUSHNtTGo4VnVfYmJoTEExOTVrRDlKMG56dUdWZGcyOGFSZnlPakdMWklNV0pIdUFHZVQxUWt2OWw5eldjTXhLYw?oc=5",
+     "source": "三立新聞",
+     "time": "2026-12-20T10:45+08:00"
+    },
+    {
+     "title": "買0050放10年！多做1事「市值竟高203萬」",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9meWI3QUdKWExhaE5VRW9HdlcyNm1aWFVoQldrTVpMTkNSRnVFV3JPVl9OZFFBekVRd0tDOHhlR2VYNVpIMnJyemFuQzRRU1FOdTNMcC1RcHd4QVZz?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "time": "2026-12-20T10:41+08:00"
+    },
+    {
+     "title": "贏過0050？這檔ETF「股價才三分之一」優勢曝 達人點名1族群",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5bG1mMElFUV81VEZGVG1JczdkTXVUYUlhUjZhRXFoLXBDWURVQW01VUJNc2MxaVR2ZkY4aHdqNzNjZ01RMU5GWXc1cjBwOHM?oc=5",
+     "source": "TVBS新聞",
+     "time": "2026-12-20T09:33+08:00"
+    },
+    {
      "title": "把0050全賣掉？這檔ETF「1拆6、股價才三分之一」 陳重銘給答案",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5S2xWSDhLR2hhOFRyaTRjYTFVMUtzQndZNmFEOWwtZW1wLTJNNy1UQ2ZWYlBCbDFBYUR4MW9NdWJIS1pERUwxLWtKMA?oc=5",
      "source": "三立新聞",
-     "time": "2026-12-20T08:53+08:00"
-    },
-    {
-     "title": "台股上週谷底大反攻！國家隊灑近14億搶進高股息「這檔」 反手再捲0050破2.4萬張",
-     "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOaF9FV3hwNHQ4eFhrSVZETHhvQnNIbWtQWHp4VUVwb0Q5WGRUR3JVWEM5dkV4RV9XdHBBSktjZlFKSUlrMUtqaTBaZERCVng4VzNReml1VjM3eG04b2hFblM2M1FGY3g2TDVOc1VxdkM3UzVqMVZrM0U5OWJUVXBONnRqUDA1WmloOFJZd3JfYmVOYmlPTmg5UWdXRExyX2hUV1dnQjJhNEdrVWFxV05tNVhUR0c1cGZ2Nnh2OHVCMmY3Nk5TdUtVNlJoWVFRM0hKV2VwWU1Fd2d2TktPRk13WFFOOC1ycExCdFI0aWVGVENvbVZyeWo3Q3ppMl94Ym1rclp6dU5jMVhWRWRWeFdRVjRXSVZpNFU3VTdWMFNzYmwtRk9LTXJ0emRYMWJseHFEbXdHMk9rQk84WWUzTHZVd29IY1JZS2J4bDNfSUtDUHUtVko0bWk4LURjVTc0WG5xWU1DZnpIVTI4Y0MxRUxyU1pGUFNuYzUtVHk4SFUwN18tTUlrOGw2ckpjNnlCSlJiTEhtLV9rd3BDMWZjU2dUSmhNTjhtSEVaeHBkaUk4SFZEV3V3MGF6QUtPb0lTc0VrLTRGR0s3UQ?oc=5",
-     "source": "Yahoo股市",
-     "time": "2026-12-20T07:00+08:00"
+     "time": "2026-12-20T09:00+08:00"
     },
     {
      "title": "元大台灣50 聚焦後市",
@@ -318,22 +342,10 @@
      "time": "2026-12-19T19:50+08:00"
     },
     {
-     "title": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nSWVLY3ZrOU4taDhpRkR6b2RyNWdZYXVQdU5vcWpqRWlWQlZzaXdtQktUNC1HSU05dGhJTzVaVmZMY3lHblZYYTZqY1hrczlCYno1OVhhQk1PdjhVVE00?oc=5",
-     "source": "口袋證券",
-     "time": "2026-12-19T18:19+08:00"
-    },
-    {
      "title": "0050、00631L今年報酬率都約40%！他質疑正二投資效益 網揭背後原因：波動耗損",
      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQbnNHYlFRZ3hDb1JFX01ibFQ3MEhUMTJhUGFTbTVBUnRUY3g3M1FUNDVGX1ZPOV8yOXI1UkJjLS1weUR4U2VvRkVNWkVHUU00ZHVPSnV1OXVxN2VfdjRBREEyMEsxOFF4V3lhNUVnU3Q1X0xvQ1pCUXhsNE1QUlV0MXJxVGpUTG1oUGI1MndVdUFRYzZJREhOQUdwRVBSUzZpWDAtTEY5dzY3bmlhZWhNUlMyaG82WnljUlZZbHZzWUhBZHlYVlBsTm9GX0ZRd0Z3bHlaUk9TQlNOMDhTQ3lqSmhwcURONXJNX3VUQ29XNW14MGNneU0wTVNmMUEwN0tscUExLUdWU3BOQWl3bzF2WWlsQ3NadHZsSWR2ampyLWJKVFJvUmU2MDBadlU2dDJoUXU3RTN2T0R3MHIyV3ZNVDlzemNBTXg1YjVCQTBpTXVqa3FyczdOalZQVzdsTlRzTmk3NDJHWHFrRTFpYS1kcXEzUEZseUJsWEdsRldudm9felM4NzVSeW83WmdOYlltcE45ZzBLVWc0WDVtajk4SVdKbXUxQjBw?oc=5",
      "source": "Yahoo股市",
      "time": "2026-12-19T11:58+08:00"
-    },
-    {
-     "title": "0050正2買在40元慘套牢！ 他想放著不管 網曝殘酷現實",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tQU5HZ0VfOGVDazU4TXFzSXZtLUpteExLdlY3dFJoOFdEcDVLd2J2UEdfZ1V1eW1fb1RCWU1ERHlHX25wa3lBdDU2b1Z1ajFlXzU2bUdR?oc=5",
-     "source": "東森電視",
-     "time": "2026-12-18T19:07+08:00"
     },
     {
      "title": "12/18 0050(元大台灣50) 持股異動｜新增 1 檔-ETF股長",
@@ -354,9 +366,9 @@
      "time": "2026-12-18T18:00+08:00"
     },
     {
-     "title": "整理包／0050 市值型 ETF 王位遭挑戰！006208 一拆八搶市 009804、009816 也來了...四檔買誰好？",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MMzBtcV8zRmJrTngwLVVrVXFyWXQyY3l6YnJrd1MtMmlvSmRud2EtN29EaWJiTlQtcG1iX0JVUm1UeFFfZzJBbUlWcUx0UmQtcHNJakI1UFBtWC1Q?oc=5",
-     "source": "經濟日報",
+     "title": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nSWVLY3ZrOU4taDhpRkR6b2RyNWdZYXVQdU5vcWpqRWlWQlZzaXdtQktUNC1HSU05dGhJTzVaVmZMY3lHblZYYTZqY1hrczlCYno1OVhhQk1PdjhVVE00?oc=5",
+     "source": "口袋證券",
      "time": "2026-12-18T16:00+08:00"
     },
     {
@@ -370,18 +382,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoMTM5RmlpVmJOckRfdVMzRnRET1ZOZng4aEpnUFhTRkpYTHFwV2R4SzlZb1NqOEJDUWlLUllyN28tMzViNG9KYi0wVWp3alBNRXZvUWtxaWQ5QdIBX0FVX3lxTE40MUM1M2pFUlkwUmpSTGhqQlNUTnFWNUkxVlVsSE5OY1VQaU5yeTRWSzNxbnEwMEdScFY3RjdTRzV2RUI0N0NmWjlWRGVBeHFHNEdldW9RX0ZDM2NsMlJn?oc=5",
      "source": "經濟日報",
      "time": "2026-12-18T16:00+08:00"
-    },
-    {
-     "title": "0050搭0056、00878還是00919？小心踩到「這個地雷」！林奇芬點名6檔高股息、4種安心配置這樣搭",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR1BKUGtGNEE2Mlo2QWhKRGxsMTVjX3E2NWZybEcycWJTWmtyUWVqWkhBSnJISVpXN19qMVByVTNuOEV1dkhHVjhTOGUxUkRTLVh3SVlrWEhydlcwXzdNSnhfU1VTaW1rVzhrTVkyODNpRVRoRmFCWGdWM1hTVW9GNQ?oc=5",
-     "source": "今周刊",
-     "time": "2026-12-18T13:57+08:00"
-    },
-    {
-     "title": "尾盤小心大震盪？「5大指數」成分股今調整 異動盤後生效",
-     "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPbVFuWWc2bVFIQU8yS282LWhzejlucDhxNWR6TklTLVBLUWRQc3gwRkI1WEhtNkptVTVmZ1U3MVVZWUhIWVlNSzNEcWpGT09zUDNDcFJLTllweEpnSmlQTV9UaW9IY1VkWnFITWZyZTJyUnlXOFY3TWtWa3BBNVpmMDg5N2lvS2VTb3NDeVBYbVZwMEdDWmNCY0Y4RWt0b1pWbjVkNmJSeW93aE1KTFR1R05ISUNNMzNOUzMwYkVfMkZSTUxxVFF1eVY0UVhMZTNnS0J2aWdOaXdRWk9yeWppMXZMdW9kTktRQ3pweDZSVGM2aHo4YmdkTzE2eDRKazFGZFVOQy1ZRE82Uk8tMUVaWlNGMWlfeWRxODhVSGYzWUw3X0wyY21TWlFQQWk5WkpqYmNIRWNpanY2TUdVaW4tYzVncnpuQUp4OUpmQkEtNlVucm4ycFZvT1Rjc1ljYkkzX3h5V3lhTG0?oc=5",
-     "source": "Yahoo股市",
-     "time": "2026-12-18T10:34+08:00"
     }
    ]
   },
@@ -389,6 +389,18 @@
    "id": "2330",
    "label": "台積電",
    "items": [
+    {
+     "title": "台積電德州設廠 股票該進場還是等等？外媒直言「最大隱憂」全說了",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyR0tPdENIMk1nZTFuTm9DYnN0b3ZwWTdXTmUtcnc0MUJBRlVQeUl1NnFmbUp5Nm9sRHdad294S1NtWEhrLTZRbTJVaVpzLVA3WXF3RE5udVUzZHVQdGpr0gFkQVVfeXFMTk5BSUdEMnJZTHFMdE8zaGZmNTdHU3EwUWxzbExKZVI3bWtWTlhwY3VxSUZuZDk0MlZ3aUJVS2ZZRWR1NVc0ZDBrVWVrTjEzWjc5b05fSEdjajZaTk5hWURLeEpTaQ?oc=5",
+     "source": "自由財經",
+     "time": "2026-12-20T13:15+08:00"
+    },
+    {
+     "title": "聯電股價跟漲3.1%！豪砸1389億資本預算拚產能 台積電領軍四雄反彈「法人按讚這2檔」",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xSWpJbU82aW4wdzlOb195SmZkV3hRekVETm1KNFBYYTZiZndWb29FZ0FOX2hCeHpjMUFTUTJyVWxJbl9POEdEY2dnTQ?oc=5",
+     "source": "FTNN 新聞網",
+     "time": "2026-12-20T10:45+08:00"
+    },
     {
      "title": "台積電廢酸竟成搖錢樹？鋒霈靠回收兩頭賺 興櫃股價一度飆至4倍！",
      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPcFpWM0NYNVpTdFB6RUNFTU5zMnQ4RTIxb1F3blZWRTVzUEQ3NUhqZTVhaVcwRmNUaVdYdnItNkxFVFFmd0tubUo3SWxnd3N3cjFYMUNzeHRVOUgzNExTRGl0ZHFSZUM0ekk3c0E5N291X2xZMTlmemExZDA1elJRRVFmRTA0a1IyNGNLQWRYclVLVWVyWnNWYXNoWDRKczVtMXMwRlhDS2d6Z1VzQWRVS2taV3hIOVhCYnZsSzA0U09sYXBjdmt1b0xwMzlGODl3eGdjQ2RqakRKVllCckYzeXU5dGs0QW15NFpkaGxYODdaeHJfcFR5WTNicmVrWFhBRG5Fa2xuWjJnTlQ1N255S0E5aXc4ZXdQN1ZFYmo3T3ItRG5kSnFfYnljMmQ4UFhodU1YdWlhOXpueXdPQ2FGbmJ3QjE3SmF5Ty12T19qd0NRMFJUeU4wNUk4WGE2b3Voa1VYS1kzTUtwWWJrUGJsTHFVdi03X0hvUVJub2lTZGlCWUF5bXZ3d3FVbTVRWVRF?oc=5",
@@ -414,10 +426,10 @@
      "time": "2026-12-19T18:15+08:00"
     },
     {
-     "title": "台積電2,000元是甜甜價？PCB女王解析3類人怎麼買 揭明年投資一字訣、點名4檔",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSR0xzZWdmWXp0NXVPOVJvZkhSRnMxYTBsc0ExVTFHOXVzY2c5Rlo4ajZCaWV2YXFoUm4wZVM2UllCUDJVdlRteElaMjEyMDZxUEVvTGlYdUpDOUxJUmVj?oc=5",
-     "source": "工商時報",
-     "time": "2026-12-19T08:43+08:00"
+     "title": "美股收盤》道瓊漲逾600點連三紅！台積電ADR反跌",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9waTlab1RVR1g3U2ppR0VfV0N0Wmtya3hvMG9sVU1QNXJQSlkyMHpXYWV6LXZsaEdkZnBYejV5TzBveXphU0RSWUVWdExRQWdvVkJ4aC1DNkNGSkJPVk800gFkQVVfeXFMUFNqRTZ0YTk1d1FLZzEzTHF6eVRsWFlVajdRR0dZOHVBUi00b3I3U1U3SnRxT2RzUEM0cDFGSlh3ZFBhUmpfTkNQRmNvWDRBN2Y1LWthSlpkS3Z5WG01bTE2dldxZA?oc=5",
+     "source": "自由財經",
+     "time": "2026-12-19T05:43+08:00"
     },
     {
      "title": "台積電跌破2000元是買點？外媒估3情境上漲空間：2030年股價翻倍也不意外",
@@ -432,16 +444,16 @@
      "time": "2026-12-18T23:11+08:00"
     },
     {
-     "title": "台積電跌出黃金買點 反而是進場時機？外媒喊2030年上看「這價位」",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45UXZpRGlEbzFiYVNBUTJFY2RlWjVQRG85R3AzV1B3d3FzNUxtdmJaSFdyTTg4c28tTDNvUXFDWGpWYmVFcVFZaGNhRzVVZ3d0azB1Nll0b2p6WTJIamhn?oc=5",
-     "source": "工商時報",
-     "time": "2026-12-18T21:26+08:00"
-    },
-    {
      "title": "跌破2000元反而是買點？外媒重大預言台積電「這年」股價恐翻倍",
      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPbXJqS0dLeDdkYmowNjFBU0dxeWUzem1HOXJRdlFhYTlTT3VSc3luTnRSRlEzRC1iNkFEMk5wT1NwUzI5ZE0xcFBOaHFZT3hodFJDdmQtVTN3QzYzMGZkN2xnUnhldGtEWGQzNnZkaTVlTncyWnNjNXlyU29RRy1pREl3c2tNRE1rZ3VZd1NaZFI5elhhS2ozUVBudVQ4NVA4clFIZ3RZa05JY0ZTNkpJdFlYanVpT3poLTNSLVZXaUVxVWtrM0tlS1RQVDE2UUo1QVl5emJ4OTR0WEp4MjJWeno4Skw4dVJYS2pIcHc2cHkwVlpJQWhmMUxGalNoN2JfLUphaWVsWk91cm5Xb1RPUGhLOElHZUo2YnVvWnIwdjJxX2EzbXlZbUFoNVNTZFlvU3hiS0lPZUhqa2g4Zl9GNGU4YjhhUi1PdzBtd25xbmlfY3hsVmJLY1RJdmx6RkRnRmw2aEIwd1QxRHVxSXBzVGprdm9CS3JQOEdYeg?oc=5",
      "source": "Yahoo新聞",
      "time": "2026-12-18T21:09+08:00"
+    },
+    {
+     "title": "台積電跌出黃金買點？ 外媒喊機會來了2030年上看這價位- 財經",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ETHZmS2twYTR3a182SVl6cmx1YUhBV0ZyUjMtNVY1MWl1cDJ4OFJTZm41cTl0MGFOWGJUNjFHM1lmSW15M2k2QW9fTTV5R0NCS0pXeXlIT2g4UmRudFlmY29KNlVIc0o3OXpzU01R?oc=5",
+     "source": "中時新聞網",
+     "time": "2026-12-18T21:06+08:00"
     },
     {
      "title": "台積電大跌是買點？美媒推算2030年三情境：股價樂觀可望翻倍",
@@ -466,18 +478,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDUW94YlZEcVJoeUo3RWdIWmtLV2k1anppNEZ6SERIbUd5cWVWY1dfcHk3SHZZMUZGRWNmOGxkYnBGTVhCSlVpYTBtNkF6bTAzallTYnY2SDNvaDVFbVHSAUtBVV95cUxOMTBpaWRUYnBJNlB6WlZjVzZnY0VOeGZzR1BXanhsbmhtOTU5dTJ1MnQ3NzNiSUhCMkxYY1JjSmp0Mm5ISExZNVZPVTg?oc=5",
      "source": "ETtoday新聞雲",
      "time": "2026-12-18T17:06+08:00"
-    },
-    {
-     "title": "台積電股民撐住！外媒拋重大預言「這年股價有望翻倍」關鍵原因曝",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2dFl1WERoUmRPRExkOHBkdG1kMFRzeWlWS3U4YWUzbHBDNGFuSm9DZkRZTEg5Nm91T0R6RnBKS1prYnNCS1RsV2x2My03YnBLVENySkJsajNCTXFMSWdGTmFjOEltUQ?oc=5",
-     "source": "民視財經網",
-     "time": "2026-12-18T16:48+08:00"
-    },
-    {
-     "title": "台積電股民別崩潰！外媒曝2030年驚人預言　股價有望直接翻倍",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yTHdfTkpxNnVHUk5tcHMxTnhlcHVHV2pObGtlY0VSZUdjU2s0RnJBb2dKU0tvVGUwQnZLdzZmdTV4OWExakVJbtIBTEFVX3lxTE04M1JHaXM4ZmFsenRmRUxUWWVTWXZVREJSbGRxazFfRU1YNmNNLXVTYUZsMy16SHhzVTB0VkRoZVNNQzlVTjc0aTVNN24?oc=5",
-     "source": "三立新聞",
-     "time": "2026-12-18T15:25+08:00"
     }
    ]
   },
@@ -492,12 +492,6 @@
      "time": "2026-12-19T18:01+08:00"
     },
     {
-     "title": "00406A規模1,945億、受益人破72萬！別拿「蘋果比橘子」 連5次預估配0.138元",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uQmdXc1l6eEdnaGJGM044Nm5OX0F1Y2ZkMEVVbllrb0NMdjBDeVNzYTVtWDhQdWZNcUh6ZVZDYkx5UWliZUhad0IzVzNXMDNvNXVv0gFYQVVfeXFMTldubjNjS1VzazJlc1lWUUVuUHpka29PbncyUUdIMGRmcV9IbktNdUVDZl81S0F0aVdoOXVpS3dpSzBYNzR5eVpwcUNrRERLRjRQTjNZc0FPUw?oc=5",
-     "source": "UDN",
-     "time": "2026-12-18T21:36+08:00"
-    },
-    {
      "title": "台股愈跌、00406A 受益人愈多：統一 00428A 1/4 開賣，策略差在哪？",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mSzdaNk0yQnNOLXJPdXVJSExCZkQ4THBWdUU5MC1vZDJfNTBXQW12MDltNmtxakRUNGpaU0lzTkR5dUE2bl9Nb0NBc19zajJnSGkyNFNKQQ?oc=5",
      "source": "Business Insider Taiwan",
@@ -508,6 +502,12 @@
      "link": "https://news.google.com/rss/articles/CBMipgVBVV95cUxPREpuMjYzY29lOGJ2V0FSRHdxWmp1NUZpMThyZUxSNkd5eU1GYXlqQm9RbXJyQmluanIxeE5aaUhua2ZZLV9mT2lWbDhUVnQ2ZVoycWwxM0ZpSGp5RW1nYnJvcDRWVkkzb0tDZHVvdlNWaDFwU0NfZ1JOa1BleGhKSndYMVF2WFgtNGgySU9WYThjUFE4Q29NWF9JZFBUR1NqX05wdkVhaXk0YkMtYU5GZ1JvUVctdkxFXzJMWTIyNTN5eXBnYUxGNHdKUThsWEVJUDczZjQ4Y3FzYnlFQndFdWhIWm1CeEFxZDJSdTlZR3VISzlaQW10Z3llOW42Si1CS1NOVF9ZYnJQMmNVR1cteXN1WE1CNmNqNFVfU3VwSDNESDJSRGNSck5PV0JKVHF2MHQ1aURvZEpzRFR4Y0dVc0Y2b2lZeGJGRVd1UnA1NE5YWkpmZ0ZpbVltdk1KbnliNEZlODhBYzVfRGFoUExPRWp0OWxDTG1HdVo3OWp1TWJVTVR4SVV2U1VEZGNIc2hHSGlfa1lFN2dreXVYbUxxUllXWTVRblg5blF3NGFWbzhuUGFZaFIxYmE5b0dONDl4THZFY0pnc1B6bWJqMkhiQVFRcUhhOUoyRjhpT0txZ01MRjhzUlBkWVFneHJHLTVQaXBSRVM5SG5xRVAxeDZVcFJfR214T2ltSjFNYnEtWkJJdzZxQ1J4UWdxUGpjZkt1Z0VoZUswVFJVX2ZhQjJUM1hlMmM4eTlJSTlKQlc4anJ2U0dGN1JWeFdSY2ptM2FBbFRsdW1yVG5yVzRZS0dYNjdCcndzVGRidmtuU1FzTVkxUnhvNkZvNFRjQkVtRXgxU243Wm1RMXJhZXQwR0VmTkhtRzB2WkRHTnZ4bW0yN3VLRVc5Vmc?oc=5",
      "source": "永豐金證券",
      "time": "2026-12-18T18:05+08:00"
+    },
+    {
+     "title": "2026/12/18 00406A今日操作明細",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9palczcHM1QWhCbzY0bmV4WWRrME5QNzZzOEp3ZjRXcDlQbVRPbzBURXBRWURFX2FMeXB4Ql90ZEQtOTlrbUlWVnh4WDJ2VVdWZ1FzclJKdTc?oc=5",
+     "source": "CMoney",
+     "time": "2026-12-18T18:03+08:00"
     },
     {
      "title": "台股重挫 投資人狂買 ETF！00406A 爆出159萬張巨量",
@@ -526,6 +526,12 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RSW8xbVVFYklaYWxLWHBNckhzaV92YzNhSVdWQjJseE8yTGRKVGZfLXVqRDNmM2tvM1llaUlCOTlFeFdSU1JaU3htbm44NlZuNm5QSUtvNlE?oc=5",
      "source": "CMoney",
      "time": "2026-12-18T10:21+08:00"
+    },
+    {
+     "title": "00406A規模1,945億、受益人破72萬！別拿「蘋果比橘子」 連5次預估配0.138元",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uQmdXc1l6eEdnaGJGM044Nm5OX0F1Y2ZkMEVVbllrb0NMdjBDeVNzYTVtWDhQdWZNcUh6ZVZDYkx5UWliZUhad0IzVzNXMDNvNXVv0gFYQVVfeXFMTldubjNjS1VzazJlc1lWUUVuUHpka29PbncyUUdIMGRmcV9IbktNdUVDZl81S0F0aVdoOXVpS3dpSzBYNzR5eVpwcUNrRERLRjRQTjNZc0FPUw?oc=5",
+     "source": "UDN",
+     "time": "2026-12-18T10:19+08:00"
     },
     {
      "title": "台股一早狂飆千點！成交量前5名清一色ETF 00406A暴量25萬張奪第一",
@@ -568,12 +574,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uX1pPV3p5cXZZdG12d051bWNXcEY0eXZLTkhqUWUtNXNYbE5xRW40UE9oOEw5aVRFOU83TjRZNUxnckN0V2djRTlLLU1jb19BUkk2MVVucVZzUdIBX0FVX3lxTE9JZ2J2OUh3ZU5pd3JmV2VaZFFIQzZ1TVdiam1WSHJ6M1Zqblc3cW5JZzA0d01ZblZoVFpaMl9XMDNraXV5RXV2UE80UGh3dmgteTVESEh6aXZIaHZwR2Fn?oc=5",
      "source": "經濟日報",
      "time": "2026-12-17T16:00+08:00"
-    },
-    {
-     "title": "00406A配息最新進展 1月預估配0.138元1/4除息 外資買超居冠",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WZy1IQ2Z2c1ZtcGNiSGQ5WkNtMVNiLWE5RE9YanVpR1hiX0JaR28zaGtNNV93MnRhcExRNlpjbE5kWkxkTEVubUVTLVkzQTQ?oc=5",
-     "source": "天天上新聞",
-     "time": "2026-12-17T15:40+08:00"
     }
    ]
   },
@@ -582,10 +582,52 @@
    "label": "富邦台50",
    "items": [
     {
+     "title": "小資族歡呼！006208分割案正式通過 明年2/23恢復交易",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeHNNS1JGaVBneVgtNDViVmJxX1BfdkY1VzQ0WUtuMGVlVTlENGpRSUJ6QzhnZ0hacTlVX2ViOGlsNlY5WHQ5MUhlMnRVVDZ6TTZCWGJxeFNmWHJGcHVxSjVUNk1tVVo2d0IwLXRTdUVETGxJZDlqa2p6U1dFWEhEbkRR?oc=5",
+     "source": "壹蘋新聞網",
+     "time": "2026-12-20T13:47+08:00"
+    },
+    {
+     "title": "77萬股民注意！人氣ETF確定分割",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KSGRKdURtUndyUTJ0RFM5WGhlQVN0b0RFenJOZ2ptZFBOaUFyZFFuZGxOZ1dkTUJhOFR5M1J2WjhTaUdnZG5BV0U4NlBfN3pvaXBvN3FONA?oc=5",
+     "source": "東森新聞",
+     "time": "2026-12-20T13:31+08:00"
+    },
+    {
+     "title": "006208擬1拆6威脅0050? 法人評「費用率」為關鍵",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tQlo1ZlBvUnZzaVRKSGNzS1dfc0VCNnAzSzFJNUU5ZE56aVQtM3d5RmxYX1ZwaWp3MVNDTU11ZGV6MGNBRWlxVmlkUkU?oc=5",
+     "source": "聚財網",
+     "time": "2026-12-20T12:31+08:00"
+    },
+    {
+     "title": "006208拍板分割 最後交易日曝光！同追台灣50指數 比0050更省嗎",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GYmhWN3VETXg3OGFNWDlab3BVMjJJdFR0X0FYc0RtQmFPeWJRaTFEQVNNSXF2REh4Z2pEM2ZaanBGRDg4aFByRXozZw?oc=5",
+     "source": "三立新聞",
+     "time": "2026-12-20T11:25+08:00"
+    },
+    {
+     "title": "006208拍板分割 費率與0050相比誰較低？",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tRmlvcWhxYkoxRUUwSDRuaWVabS1ZTjNvQVpEb3hLVkZWTjIxWlBhSGlDdkFOVXBGZkVvS2dQWFlyME9FR0c0c1VCek90cGkycUs1b1RQX3RpYzNX?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "time": "2026-12-20T11:23+08:00"
+    },
+    {
+     "title": "006208確定「1拆6」！賣0050轉買划算嗎？陳重銘點破關鍵：沒必要",
+     "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQaDFqM1otZ1dKeExWbmdUY1lGOHdGd2FMOHJuTmpYLVZlV0NMTHRmVTZkeWVySjJhN0tsUXB2cjJnNGJ6Z1phcFh4ajRGbk5vWmxsbF8yY1BoYlhDU2lGNmV5eEdYSEV2RkFXQ0Q1bHFISUo1ZGhyQzY4b3dQd2pGTnlpZEYyTDJfTTZhbTJWUXhYMmhfMlBtNXFXYWxqVTRTTlZYSGVKWFBVdEdPcGswMk1NUVBvUXFfeHFWNVFCX2tqZm91U3JEYUVYdkFLUHNyZG10Sk1PM1RScUpqWElDNDJoc3hWZjNnZ21hd1Z2UDZRdFoxNHFrR3pESVlvVnlNa1o5YjQ4NWR4VVotQUg1WHZyWXhCZk5ZWUUwbE0yOWJBWUZoeDJNSEU0UHlRUFJRb2FXV1RadmNFdUdWaGhTNjF1SzB4RjFXMW9DODVZNzRELXZ3?oc=5",
+     "source": "Yahoo股市",
+     "time": "2026-12-20T11:22+08:00"
+    },
+    {
+     "title": "贏過0050？這檔ETF「股價才三分之一」優勢曝 達人點名1族群",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5bG1mMElFUV81VEZGVG1JczdkTXVUYUlhUjZhRXFoLXBDWURVQW01VUJNc2MxaVR2ZkY4aHdqNzNjZ01RMU5GWXc1cjBwOHM?oc=5",
+     "source": "TVBS新聞",
+     "time": "2026-12-20T09:33+08:00"
+    },
+    {
      "title": "把0050全賣掉？這檔ETF「1拆6、股價才三分之一」 陳重銘給答案",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5S2xWSDhLR2hhOFRyaTRjYTFVMUtzQndZNmFEOWwtZW1wLTJNNy1UQ2ZWYlBCbDFBYUR4MW9NdWJIS1pERUwxLWtKMA?oc=5",
      "source": "三立新聞",
-     "time": "2026-12-20T08:53+08:00"
+     "time": "2026-12-20T09:00+08:00"
     },
     {
      "title": "006208分割日、分割價出爐！20萬「1拆6」變3萬多一定漲？能複製0050吸金效應？停牌到何時日程先看",
@@ -628,48 +670,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uY2NrazBMMzJkUFNwYkNKaWFFQlBqY2dSeG9iOHl2NlJpdU8zVU9XSHo2Uy1YV2MydUJDSkJ4MXJCRDEyUkVtRzlhMGhjMjRZS3VIeHBkSlJjS3huYlE?oc=5",
      "source": "中央社 CNA",
      "time": "2026-12-18T18:59+08:00"
-    },
-    {
-     "title": "12/18 006208(富邦台50) 持股異動｜新增 1 檔、刪除 1 檔-ETF股長",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX1ZRUlZSZFAxWHFXaU5JRzRxNjQ0OVZkZWh1ZHJGTlNiWXBiODFmcDlGLUtPancxNnhrLUI3UGVEWV9EbmZkMHE4aUI5Y0dOdkFiNFRSeFhoQWpHZWFyblAwd1hFbkgtTGJlWE9ybXV1anhZV3dIRFN1QUhXajFMVQ?oc=5",
-     "source": "CMoney投資網誌",
-     "time": "2026-12-18T18:52+08:00"
-    },
-    {
-     "title": "006208確定分割，每張3萬就買到？「記好日期」分割期間不能買賣",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12NVdELVVKUlFXOU1SbFZlQXJ1Uld6Z0M0OHl3Tm9FdnlseHNhcUZEN1NOc2RUZ2lHR3R3aGhRd0xhYTdpWEMwZkRjd21fUQ?oc=5",
-     "source": "遠見雜誌",
-     "time": "2026-12-18T18:45+08:00"
-    },
-    {
-     "title": "最甜台灣50指數來了！006208分割案正式拍板、預計將一拆六",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBObDFlMHFZOVNOeElBanJnOEx3UW1kLUJqTGxhSE1jWWJzX2hGMU1oNXNadDh4aDlKdVVHRXJmUk1DOHlBLXJ2RzVINDNTX2k3OHF2ZlV5eVc?oc=5",
-     "source": "CMoney",
-     "time": "2026-12-18T18:36+08:00"
-    },
-    {
-     "title": "快訊／006208分割案通過！曝新規劃「不是1拆8」明年2月動刀 98.14％壓倒性贊成",
-     "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNOXpqMnZyM0UwQnRiaG1BRUc4R21EcjdhUDZqODFjTVlLeUg3QWJSdzhYSUxqdzA3b19jVFVlRDhKVUNNMWw1by1pU1Z4b25zekVUWkVwUXp3STNCaU01Tl9yWXFYbmU5UU1BaG5UNDdSMzctVW9PZkV1XzFKaE1Yck16a2NCWXl0NU9UZDViZ3RaNlpPdEtib2E5bndORlBhbWFPT3hoU1FZZUw5TUdBb1pvUFNKVjltNmw3eElVeXl5dG9lWUI0ZVpscW00RGJ5NVAxdjhYb0VBWU1VQ2RTNXR4NC1vYUxxWldUSUctdlJrdkk0cUdyV3dmUDVPck80bzViemxwWHpwUmY0ZE9Zb0JzYWxkeVN6QmN1VV9QMThHTlI0VGg0eE5MV3JaNjRlbUQwRjlabFlXY2dRcjZqZW5VWUJMa3cySGhxRU9MajE?oc=5",
-     "source": "Yahoo股市",
-     "time": "2026-12-18T18:25+08:00"
-    },
-    {
-     "title": "006208 分割案通過、將 1 拆 6！明年 2/16 最後交易、23 日恢復交易",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zbFlFWVBHd3hNS0c0QU0zZjR5RE41VFFCZ0JJSzMyZmtYUW5ZeXJJM0JEeUpvZ3pvZUJNWFgwYVBvNU5fVnd2NTRkWGlnNWF2UG5nXzZXZw?oc=5",
-     "source": "Business Insider Taiwan",
-     "time": "2026-12-18T18:23+08:00"
-    },
-    {
-     "title": "006208分割今表決！1拆7恐變1拆6 拆完一張3萬多甜甜價",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jN3dzcDB0Q3pOT0pFWldSLU50YVpLQ01CUHJOVEJRRDMwMW9jM3lLd1pDbG1oNUJneHYwU1VvQk5pMHZUVWtRbkhHaw?oc=5",
-     "source": "三立新聞",
-     "time": "2026-12-18T18:16+08:00"
-    },
-    {
-     "title": "006208甜甜價來了！分割案正式通過 明年最後交易日、啟動時程出爐",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GamZvUlAxXzd0ckNURFhqYlhLWGJYeFkwRGRqelN1cGcyaVI4eGlmZHY0emRVNlYyblBpUFh6N2lDa2lzSDY0Nk5QYllHSW8?oc=5",
-     "source": "TVBS新聞",
-     "time": "2026-12-18T18:13+08:00"
     }
    ]
   }
