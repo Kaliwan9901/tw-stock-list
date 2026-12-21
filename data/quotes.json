@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:53:14+08:00",
+ "updated": "2026-12-22T07:33:43+08:00",
  "stocks": [
   {
    "code": "5904",
@@ -15,6 +15,9 @@
    "limit_down": 53.4,
    "time": "2026-12-21T14:30:00+08:00",
    "source": "TWSE MIS",
+   "change": 0.2,
+   "change_pct": 0.34,
+   "stale": true,
    "history": [
     [
      "2026-06-01",
@@ -544,9 +547,7 @@
      "2026-12-21",
      59.5
     ]
-   ],
-   "change": 0.2,
-   "change_pct": 0.34
+   ]
   },
   {
    "code": "0050",
@@ -562,6 +563,9 @@
    "limit_down": 81.0,
    "time": "2026-12-21T14:30:00+08:00",
    "source": "TWSE MIS",
+   "change": 3.15,
+   "change_pct": 3.5,
+   "stale": true,
    "history": [
     [
      "2026-06-01",
@@ -1119,9 +1123,7 @@
      "2026-12-21",
      93.15
     ]
-   ],
-   "change": 3.15,
-   "change_pct": 3.5
+   ]
   },
   {
    "code": "2330",
@@ -1137,6 +1139,9 @@
    "limit_down": 1915.0,
    "time": "2026-12-21T14:30:00+08:00",
    "source": "TWSE MIS",
+   "change": 70.0,
+   "change_pct": 3.29,
+   "stale": true,
    "history": [
     [
      "2026-06-01",
@@ -1694,9 +1699,7 @@
      "2026-12-21",
      2195.0
     ]
-   ],
-   "change": 70.0,
-   "change_pct": 3.29
+   ]
   },
   {
    "code": "00406A",
@@ -1712,6 +1715,9 @@
    "limit_down": 5.71,
    "time": "2026-12-21T14:30:00+08:00",
    "source": "TWSE MIS",
+   "change": 0.1,
+   "change_pct": 1.58,
+   "stale": true,
    "history": [
     [
      "2026-06-11",
@@ -2237,9 +2243,7 @@
      "2026-12-21",
      6.44
     ]
-   ],
-   "change": 0.1,
-   "change_pct": 1.58
+   ]
   },
   {
    "code": "006208",
@@ -2255,6 +2259,9 @@
    "limit_down": 182.3,
    "time": "2026-12-21T14:30:00+08:00",
    "source": "TWSE MIS",
+   "change": 7.25,
+   "change_pct": 3.58,
+   "stale": true,
    "history": [
     [
      "2026-06-01",
@@ -2812,9 +2819,7 @@
      "2026-12-21",
      209.8
     ]
-   ],
-   "change": 7.25,
-   "change_pct": 3.58
+   ]
   }
  ],
  "indices": [
@@ -2828,6 +2833,9 @@
    "low": 38759.42,
    "time": "2026-12-21T13:33:00+08:00",
    "source": "TWSE MIS",
+   "change": 1083.31,
+   "change_pct": 2.82,
+   "stale": true,
    "history": [
     [
      "2026-06-01",
@@ -3385,21 +3393,19 @@
      "2026-12-21",
      39520.69
     ]
-   ],
-   "change": 1083.31,
-   "change_pct": 2.82
+   ]
   },
   {
    "name": "台指期",
-   "symbol": "TXFA7-F",
-   "session": "日盤",
-   "price": 39873.0,
-   "prev_close": 38729.0,
-   "open": 39575.0,
-   "high": 39965.0,
-   "low": 39056.0,
-   "volume": 88853.0,
-   "time": "2026-12-21T13:44:59+08:00",
+   "symbol": "TXFA7-M",
+   "session": "夜盤",
+   "price": 39880.0,
+   "prev_close": 39892.0,
+   "open": 39921.0,
+   "high": 40074.0,
+   "low": 39514.0,
+   "volume": 24089.0,
+   "time": "2026-12-21T04:59:59+08:00",
    "source": "TAIFEX",
    "code": "TXF",
    "contract": "1月",
@@ -3441,8 +3447,8 @@
      39873.0
     ]
    ],
-   "change": 1144.0,
-   "change_pct": 2.95
+   "change": -12.0,
+   "change_pct": -0.03
   },
   {
    "code": "TPEX",
@@ -3454,6 +3460,9 @@
    "low": 301.37,
    "time": "2026-12-21T13:33:00+08:00",
    "source": "TWSE MIS",
+   "change": 4.64,
+   "change_pct": 1.55,
+   "stale": true,
    "history": [
     [
      "2026-12-08",
@@ -3495,9 +3504,7 @@
      "2026-12-21",
      304.8
     ]
-   ],
-   "change": 4.64,
-   "change_pct": 1.55
+   ]
   }
  ]
 }
