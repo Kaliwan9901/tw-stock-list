@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:50:50+08:00",
+ "updated": "2026-12-27T00:19:27+08:00",
  "disclaimer": "以下溫度計、訊號與統計皆由公開資料依固定規則計算，無法預測確切漲跌時點，僅供參考，不構成投資建議；投資前請自行評估風險。",
  "taiex": {
   "price": 38040.02,
@@ -1887,7 +1887,7 @@
   "constituents_note": "成分股依上市公司市值前 50 大估算，前十大權重採元大公告（經 Yahoo 股市），其餘依市值比例推估，可能與實際持股略有差異。"
  },
  "news": {
-  "updated": "2026-12-26T17:50:59+08:00",
+  "updated": "2026-12-27T00:19:37+08:00",
   "topics": [
    {
     "id": "outlook",
@@ -1903,7 +1903,7 @@
      {
       "title": "4大投顧高層展望2027年台股：慢牛走勢5萬點不是夢| 台股雜談| 股市",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaDduWDBEUE5VdlBoVDQ1UjRLd0JTMTZHTFBJOTNWT1JwcWxPcG1aR3gzeldpeEJMaDlpdXFlQmxPX1doZ1Z6ck1nUjlzWGRzVEE?oc=5",
-      "source": "UDN",
+      "source": "udn",
       "time": "2026-12-26T09:15+08:00"
      },
      {
@@ -1962,10 +1962,28 @@
     "kind": "macro",
     "items": [
      {
+      "title": "外資2027年展望！通膨壓力未退、美股多空分歧 AI資本支出飆至9250億美元",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93bXdRRGFwMU9mVVlSajJ0YlM3Q0llN0tBM2picy1QLUU0Z3V6dmNqbk1MR1E3b0cwZXBzLXBpRzZYNHhmTW1zQ3lnWQ?oc=5",
+      "source": "鉅亨網",
+      "time": "2026-12-26T18:10+08:00"
+     },
+     {
       "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeG9wdVlxZDlkSFRXeUpvUDNrSGZMNFFxTFhBMzRxTUd1TFJhN2FIZ29xazlMeDQzVXhXOWc4bHZKRGRiWVcxaW53ZC1oVk0?oc=5",
       "source": "鉅亨網",
       "time": "2026-12-26T17:10+08:00"
+     },
+     {
+      "title": "【盤前】Fed升1碼今年恐還有第2刀！台指夜盤漲322點　台股逆襲戰開打",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFWURkT1BtSWF0Z1p1NkxYd2pYNGhGMnEyWVVaRVNnYkZjZFV5QmZYQnRNbWVISkRNc3EzUEpJVHJILWxjOVBKWtIBTEFVX3lxTE5fWVA1WWxPVjJTQjNJVTlFZVNlTEV3cUd3OHdOTWwtd0NZaWRzYUdfTjFtQjBQYWdZSGtEdEI5SG8tcnF5Y29LN0J6UVY?oc=5",
+      "source": "三立新聞",
+      "time": "2026-12-26T12:45+08:00"
+     },
+     {
+      "title": "【盤前】台股今天危險！油價破百美債殖利率又創高　台指夜盤先跌194點",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90NW9DU3hBTnFxMDJvY3JiVVNBakdpZVlEUW5ySkYxM1Noc2Uxc2ZDZERhM0k0VEd3Q1ZtODRUWEY5SmZSd1NfTNIBTEFVX3lxTFBzTjF6NVE2YkRnMFRGaUF0QnFURWZ0c0ZyR08waU1Pb1F0cnlYTHM2dWhIQS1hbDZqQVNzODNXc194Skk5MFAtR1lpNzk?oc=5",
+      "source": "三立新聞",
+      "time": "2026-12-26T11:39+08:00"
      },
      {
       "title": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀",
@@ -2002,24 +2020,6 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zWUhraU04MWNLUGpEc3A1V1lrc2ZSbWl2YjIwdHM1YTk3QWxsZllXMW1EUXkxR2dDOUJoeGZTaGhuM3I1RXVHN3JneGpHWWs?oc=5",
       "source": "鉅亨網",
       "time": "2026-12-25T11:50+08:00"
-     },
-     {
-      "title": "美股投資人歡慶聖誕行情！華爾街看好2027年續漲 但好光景能持續多久？",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XS1dDb0JuX0JiSEw1bzRtZzVTdXhway1BY0VnMzZYcGpIVHA0TGRqRmVXcHFnTDA1dTdYc0dMdG5XM2JVamRPMHFGMnBnclE?oc=5",
-      "source": "鉅亨網",
-      "time": "2026-12-25T09:20+08:00"
-     },
-     {
-      "title": "美債破5%、核心PCE創3年高，美股聖誕夜為何照漲？",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZNjAyMWxPVVBfN2lrMldQNllub21Ob0hzYlZYX0FDUVJCZHRndXdPSjZJNk9wcXBObUR6UDZMQ3o1SWlvVzNFMF9GM1ZVMDI3b19rTDlYQmNZMzVGMHfSAWNBVV95cUxQR090QXUtUE9iOE5OZ2JuZEhiLWY0dXh3OEY0TlZTQzVjNWpXVGpGRGU1RU1UWnIyWmh2WS1NQlNMX3NWNWtqRWNNa0RqRDVjNnFqbkdqVWp6cndMUF9uTmM1NFk?oc=5",
-      "source": "vocus.cc",
-      "time": "2026-12-25T09:02+08:00"
-     },
-     {
-      "title": "2027年美股還能漲？專家：別掉進「漲多就該跌」的賭徒謬誤",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45dnZMaGJrblhXVjFucUFfN1RnWmY1RW9ELVNsa1VGU0J2M1B0eTF6RGtLS0FiVGxyVWpSQTh5RVRWVlZuenJ6ODdpUTdVV0k?oc=5",
-      "source": "鉅亨網",
-      "time": "2026-12-25T08:30+08:00"
      }
     ]
    },
@@ -2096,10 +2096,40 @@
     "kind": "macro",
     "items": [
      {
+      "title": "外資買超 671 億，台股為何還跌？｜台美股市場週報 FinChart Weekly Vol. 004",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IM3NFS052cHktWUdGWUlPWXNLQ19feDVvS1dON2d1dEx3Vi1oZVBZZzRzdkdCN2xGWGMzU1ZtR1R5cnVWcWtlUGVkMnA0dEs4TVdhY212SmpmdDZxT2fSAWNBVV95cUxQS0gxb3lCanNOa1MyZktHSDJwMDVrcWZWc3FUc0VjQnVBLVBpQTlRWjRsX1VZZ2RxbmszeENWenNMNkszbUVOMld3NzZqRm8zV2E4SEFjWjV6RDFQVERWa09mbmM?oc=5",
+      "source": "vocus.cc",
+      "time": "2026-12-26T20:00+08:00"
+     },
+     {
+      "title": "AI伺服器淪提款機！外資出清「這2檔」6.5萬張 連賣鴻海2週帶走167億元",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZTFaZ2JxTHNuaDVFZE9kYW9COTVXNDhZZVdZMHRvNWRJZ252ZGpuN0lmWlZZd3hEaDRYUzdPZEJLS2lpUjk2Z3hSMU9MMm1udVBPSzhHOTdHekduRjNtV1Bjc1NuSGFuUWZ0bTRCWWU5SFhjWUtVN1lsLUd1Mzl3MlQxQmJTOGxPSXQ1X0FueFNvZXBya2JIYWlZOWlhTUJJTGw1V2lqUlR3TEpqVEV4MXpTdEhBV1F6aWxJRnBjVDdtVGUxbTBNSzBlZWsxdGNsQXlucjZXQWVNNnl1eDZyWHNRZkJ0eklaVHQ2aXc0T2Z2QVJvZUQxYkVQLXVXOHhyaEJYdTFiQU8yMTMtN3dpQVZxalV0eVR1NE9F?oc=5",
+      "source": "Yahoo股市",
+      "time": "2026-12-26T19:50+08:00"
+     },
+     {
+      "title": "迎春季煉油歲修利多！台塑化獲美系外資喊買得投信砸78億奪買超王「這檔」獲00919納入助攻也入榜",
+      "link": "https://news.google.com/rss/articles/CBMisARBVV95cUxNcE5EZS1tRG41Qjk3NnJmSFUzVDA0RklOYldIN0lzQUtLVjlPV1VLUkQyVjZyUS1Ycm90Q2tteHpmSDZXV2lObkhrZFVOdXh6ZXAzRUdBUzhFNEoweWRQQk84WHRmY2M5T2dtV0JER3VuTmNTTUNOanJzR2RFOTQzeFVYalBGNk82MDJGdk41QkZPYU5PSXVXZGtxc19QSFp5S3A4eEl2UW1TMHJVTFZ6QWwwUExycllzZG1rd3ZiN0M5UUtOTnNMMllEMVZjVkxQUXNJYzBIRk5WaW5mU1N2WXdHelRITzNjQ3VTZE1kbkNfVm9hZ2xlR2swX0xaUnpSSTcxUHpMcGJrUGpvYnJIcEpWd0F0M2xlV3VQT29GZGVMZHMtOTBDanBsWmM5ZGpFSWxhRzJnQ1RoMTZ0QkFGRWw3QnV2aTY5R3dFc1FpdkN5M0F5b2t4aVEtQkpjTUVlNldhYmpuclhYVlZlTHozY3hHVEhvaEdDR1VKRVRlcV9wSEpiVWxNNGNycDI3b1FuaVZEMng4UzhRbE5PS0Z6dHRlWFNFRkxHbFhKelQ1MldmUWVlVDV5QlJIZUxiXzdxcFgyX0RUYWhVVE5Ha0JZYU9YQ09FX0FiTVBQdE51dF9YOTZyLXRQaTZZVTBfZmJTQmdvNVFMN1ByZUM5SFRpUTNVc3JoSlJzeTI5bU5wdm1WcExwNHUzNHlRZ2VWNE9wdmNiTFlEWUVUUmwwTkRPag?oc=5",
+      "source": "Yahoo股市",
+      "time": "2026-12-26T19:10+08:00"
+     },
+     {
       "title": "外資聖誕節前送大禮！連2買超357億、台股跌完了沒？股海老牛曝「4大觀察指標」",
       "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPdUZCblZJUDJEYzFOeC12YTk2QWxKWmRNWnp6VXJvNnpvcnVrR0xkYTA1ekZGZk9CN0FyOHNKSmlUM2dBQTBodjdqSDA1dXdGTkF0YjNjUHo1eTViR0x2TTB2N211T3RfUlE3d2h0a2o3dDl3SnZNRXBGRlRWN2pNeTZhQWY5clhKVFFpVE5DLTBOQ0tmLWtMUVhSbGNQOTRtNDFVVVVIWFZsdUJrR0VJem4yS0hiZUZrTnZFVTNJVUdhRmtTcVFOeUVnaExNWXJmeEZJZFNkTHJ1VnNKZ19zRXU1N3VfUWlhdWhvQ08weEZCMW5qQW9tNTNVUnpiVjJ4ZWxrRWRLbklsQ0RHUW5URG42NTRmcUhNOHEzVXE3M19mU3lkQXFiODJyZ1JsQ3NmX2k3SUV1VFRGeWVlcWVMaVlkVmYxdGs4Vi1LSk5jVUJFN1E1bjlZOXZYZ0ItcklBTlFyMEZJM1pFMmlVSGZNc09ZVjRmbTZTWl9FczJRRWFVN1JBTGNaMVU1T1JGbDJZTEd6azBHcUVnSjVXS2YzMHZDMDF6WHM0d0FYZlppSEU5V1NUdUlDLUdOZ3JObFBVUGlN?oc=5",
       "source": "Yahoo股市",
       "time": "2026-12-26T16:42+08:00"
+     },
+     {
+      "title": "台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQVprYUpMblY0Q1EtSUtGd3lMeEgwaThvMHpXS3J1RUx0dkxhblFNWGlqVm5VbDR5NDB1SW1WRENLZUZXSnNEOUlDTHhiOXhLOHp2bWRzT3gtYVBqaFFIYnlKSEpxN01IMk0tVUk1dWFUb3gzLW5ra2ZzcU5GYnJXYTZ4NDdNQkdiNXJNVmdhWVZDbG5DYnI1QVNWa3hlSnYwTjlvQTFaUndrTVJYNW5uYWZ1Vi1MOUFvcnRsQ1lmdHBsYkFwc0ZJam1mX0VoUDJWMXpZc09VZmZNWWt6RTVzZkdJamRIM2VMVGFpcnVydExHcFBCbXc5cUE2b1JCLUVEMm5zZHJpN2xWZjJJWTdYblkzNXdjb28wMU80R0x1dTZPbWFBamNudF83Nm9INjNkMmVKR2p0aDRKbHcwZndlTFNpYWtENHVjUzN5SWd2S01sV3NOdDBpVlpQTHQwU2VxV2U2eHNpbjJKdVU?oc=5",
+      "source": "Yahoo股市",
+      "time": "2026-12-26T16:07+08:00"
+     },
+     {
+      "title": "《台北股市》外資24日賣超股：台塑化、聯電、大聯大",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDFocVRjcmFnSHdqQXFrcnFzMC1wR3UwbENOY19FQm1MdURkaUxvSHdvdTFEdlNTWlJmdTRmekZlN1lGV3hmQmdIOC1kMUgxOVRfeVFReFlzUXFWd1FrMmZYUDNLUzdWQnBUVG5Zb0hMLWRodHZlRHZXbzlwTGVPU1UweUhlN3RH?oc=5",
+      "source": "富聯網",
+      "time": "2026-12-26T09:43+08:00"
      },
      {
       "title": "【1224台股盤後】外資回補強彈逾768點，台股重返38,000大關！明日台股休市，外本比鎖定【材料-KY】、【瑞祺電通】、【中磊】",
@@ -2114,46 +2144,16 @@
       "time": "2026-12-25T17:21+08:00"
      },
      {
-      "title": "外資連2買後轉賣158億元　減碼主動式ETF",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04X0ZFZXBEWEpxc1htV2F2T3B0TldYanlDcnktQmhScGZTREhrVlVlTE9yNlJVeUU0bXlhRzFtekd1ZXo5UHFqVVFYSlE5WDRGaVRmWFVXYmlnZ9IBX0FVX3lxTE84TlpIS3lHdkQwemd4Tm5MSWhjanF3NTE3RThTdlpVcldqUGVJRW94aktMYlFTTUxpVW1wUjNiUzhoWndUOFlncC10SFIxQ1dMaW1JTGl4TXhIV1Z6R1dz?oc=5",
+      "title": "台股跌1,396點、外資卻買超103億元 籌碼背離原因找到了！",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RODloa2h4LXJzWDhGYUExR0lxRFFGdktnUmFhU19sOHlJMVZYeEhzWkhaRm5zRkZPd3l0Sk8tQ2FsVjh3cG1Sc0pCVUVtTk5IaHdJRDkwTHF4Z9IBX0FVX3lxTE5IYlNaNDljaFRPY0hxWWo3bGttTGl5UDFpQU8tTUk5aVFxNUpVNkctTTltVjByUjIxS1ZNMjExTnNiSGhoN3dRYXdoODdYam44czg2OWUzLXFfVUh6Tnd3?oc=5",
       "source": "經濟日報",
       "time": "2026-12-25T16:00+08:00"
      },
      {
-      "title": "台股重挫1396點失守3萬8 外資逆勢買超「這族群」103億！",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNNllnNV9kTWU4T3hEc1BVQkxDMmViLVJtUnFwNlJKVy1EaUhyNDBkdlh5TXNYRXpJaVZxX3NXVml1QmxMMThZMllRV2h4ZDdKbmo0Nm42UTkxeWlidnM4ZWFlbHFhalFGbmd6UTBuU3F3cVVrcy1mV0JzWEJjeWwzLUJqQzhjZmZIZzNjcERPRUFVTUF1YVR2eEZGSUlPUG9hODBDRl9PR3dlVVZyQzBYdG1Icy1iRXdmMzFPSWJDeG14Q2NoTkl3TXhTNDVUUUFYaXBNMUxfZ05zajBxZ3ZlUkNMY2hlcTgtOXZwR3diVGJjNExWbi1wWlo1bU1hNWVvRTBnVUZhVExrZ1lnSmI0RXBIekxCY2xqREJZUUVRVFJ6RWdNeExtNmRNM0xCNXlZc3lFNHp5TnV2UGs?oc=5",
-      "source": "Yahoo新聞",
-      "time": "2026-12-25T15:06+08:00"
-     },
-     {
-      "title": "《台北股市》外資24日買超股：華南金、中信金、兆豐金",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGhick5jWTdZb0ZxbzF0UmdjYVFrWXBCZVo5aVBjTWRwN1BxaUFNbDIzUFNDN2lTQTVISWlsYkM0OGVrNVZWV29IdXI3bWt5bVVhVEZySUc1dTVzMGEtaFF3SGRYTzVBV0lHODJfNnU3OFducUpZQU1GdTNqajBPUS0yQk1RRWVL?oc=5",
-      "source": "富聯網",
-      "time": "2026-12-25T09:02+08:00"
-     },
-     {
-      "title": "鴻海股價225元投信連7買1.25萬張！外資連4賣7,023張，連假後誰贏？",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BcGxraWkzRm1qMFFETWFCTVRuQ254Si1pR3JmTU05bHBxSWtfY0l0NmdlZ05XTzBUWE0yRHhmY0RxbFdkV09lSW1ERUtLSEJsaTYzZ2FVYUx2Zmg0b3fSAWNBVV95cUxPNFZQaE5rMzlNWkQ4bUpITDdic1UzNDJUT2oxOF95cDVBb3BXcWd3Zm83aUllU0QzZmMwX3BZbU9pRVpob3B0c3l6QWxFcThBQ2IzbWlEUTVhX19HMV9GZk1RMVE?oc=5",
-      "source": "vocus.cc",
-      "time": "2026-12-24T20:30+08:00"
-     },
-     {
-      "title": "台股反彈 769 點，0050 一張貴回 2,200 元：昨天撿的人贏了，今天追的人呢？",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SbEJJbGVMTEZYS29ETDkyQUtncUdEUWdpZDBfd3kxSlB1MEt5bl96djBHTFJpV1BGUDl0emRlbHoxZFZoS1lWQ3l6QnRmLWs3a1ZsdmV2aER4RzNTdWfSAWNBVV95cUxPLTVOdHRUNHpKNUpneEI0dmE2WTMyM3ktSjFzV19WVEZhOUFFVUhCOWZrOV9oQVJsTTVtakZVYmFQU29DVXlZSVg0bVExQ0E0a0xuUnhTZ2Q2NE9CUjdmbUIzLWc?oc=5",
-      "source": "vocus.cc",
-      "time": "2026-12-24T20:22+08:00"
-     },
-     {
-      "title": "外資續買超253億元、台指期操作不同調 敲進兩檔正2 ETF逾7.5萬張",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xVENKSy1EcU5fZmFwTFBPNS1DeUszbmR1QnlucXozWlVJbHFMV3pjVWlGYURfZ0hKVEg2ZXFoVS1RbkVSWndvMEU4ZnlwcVRlOHFXMUpBWUJOVlFIN0liamZ1SEg?oc=5",
-      "source": "TradingView",
-      "time": "2026-12-24T19:58+08:00"
-     },
-     {
-      "title": "台股反彈外資買超252億元加碼華南金12萬餘張居冠| 證券",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MaHd2TmNZNEJkbWtFbWF3UzR2REtxa2lfNC01TDBOb3gzWHRDeVVGUE8yUzAwZ25zY2s3TjIwNHFIUHktMVoydHRzVlVMSGJ3N25vTEpqQmVmVV8ycEE?oc=5",
-      "source": "中央社 CNA",
-      "time": "2026-12-24T18:43+08:00"
+      "title": "外資連2買後轉賣158億元　減碼主動式ETF",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04X0ZFZXBEWEpxc1htV2F2T3B0TldYanlDcnktQmhScGZTREhrVlVlTE9yNlJVeUU0bXlhRzFtekd1ZXo5UHFqVVFYSlE5WDRGaVRmWFVXYmlnZ9IBX0FVX3lxTE84TlpIS3lHdkQwemd4Tm5MSWhjanF3NTE3RThTdlpVcldqUGVJRW94aktMYlFTTUxpVW1wUjNiUzhoWndUOFlncC10SFIxQ1dMaW1JTGl4TXhIV1Z6R1dz?oc=5",
+      "source": "經濟日報",
+      "time": "2026-12-25T16:00+08:00"
      }
     ]
    },
@@ -2211,16 +2211,16 @@
       "time": "2026-12-25T15:27+08:00"
      },
      {
-      "title": "台灣不能只依靠別人：我們要讓世界知道，沒有台灣，世界也會受到影響",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FaXpYSF9sRG5ZVlRqU2wzQ2ZiLTdHMG9YSVl2ZkdfWUstUUY0MTdVYkNVdEljRmpFT2p2enNVLWw3a1FaS1FfaVF5OEphcUR3M0Y1cVNmMnZPV3VPV1HSAWNBVV95cUxQSWFkLVE5cjRHQlBzVXJ0N3BidzVIeEI5dVRRMVJpNXR4dWlyQ1E1YjM0bWtuTlZRbEtZcUZGd2ZnRUp4TWFXSDZXWmhicWRBclNBWFNFanF4YTNPenp0QnN3Uzg?oc=5",
-      "source": "vocus.cc",
-      "time": "2026-12-25T14:18+08:00"
-     },
-     {
       "title": "主動安聯亞半導體 - 基本 - ETF",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jcnVHM2FXdVo2eDQ3YTdYZlpOSVVKUWRnVkhKa2s1MTRSR3EwYWkxRzBzVU5xM0d5MUlJZjRIZ29tckN0UEFyZUZaRzh5SWdGM2FjdG13SHdDeXZEZDBBWmNVclRtT3hXTFJPcDY4d3hRRC11dWpV?oc=5",
       "source": "MoneyDJ理財網",
       "time": "2026-12-25T08:24+08:00"
+     },
+     {
+      "title": "半導體與電子需求擴大，全球礦物油顯像液市場看增至2035年 - 新聞與統計",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMjRDeHl3bWNUOHlVbnNZTE1DTEcxaER4cWFuYjFRN3B6bDdtVzBndjdRdkdlNVlINnRNOGRiX1MzRThZdmpwY2EyNE13UmhBZ0w2a2NjN01EbldvZjVvMkw3c3ozZ3EtSmxZWkhFdjQwQU5RcjRaTXdxU3lqUUR5X1VFVy1WUjNWT3piXzRfek9JV0psZzlBLU9Sd3pHQUh6WUY4Y3R2QlZCTXRxaUlMMmhpRUdTTzBKVnQyUV9iek1lcE1vTHdMMWx3UzB0b1g1bG9DajUxd2pwVmc0NnJF?oc=5",
+      "source": "IndexBox",
+      "time": "2026-12-25T08:21+08:00"
      }
     ]
    },
@@ -2230,22 +2230,28 @@
     "kind": "industry",
     "items": [
      {
+      "title": "台股別只看AI股！法人點名24檔「2027潛力股」 18檔入列璞玉指數",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84aHBiVmJKMWtxRmdOTGxWM1ZMQkhMU2wtdlMyd25kSjBSZVp6OEJfQ0dLZnlxcjFTcXFZblMxQW96M2NSM2s5NUlWOA?oc=5",
+      "source": "FTNN 新聞網",
+      "time": "2026-12-26T22:30+08:00"
+     },
+     {
       "title": "金控尾牙1》獲利王富邦金大賺 旺年會席開2千桌1/9開跑",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kaE4wdndxOVJCbDUwN3BNdkxYSl9JUjQzOGZBeml0c29JYVNlalJYVWdKdUktWWZCVlYxeHdYUkZWSk9SUDhKblFzZkdPWDQzejJOaTVyOVdHSUdUcmotTDQ0VjI?oc=5",
       "source": "民報",
       "time": "2026-12-26T10:00+08:00"
      },
      {
-      "title": "台新新光金(2887) 個股概覽 | 個股 - 股市",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LQVNwcmRVYWJYQnpuRmlwbU14WHQ5ZTN3dldNV0g0MjVRdzdyam9aSURlSEVSR3Y3bE01ZHFtaFp6WFBTRDFycGJMVUFqM1Yxdm1r?oc=5",
-      "source": "CMoney",
-      "time": "2026-12-26T08:50+08:00"
-     },
-     {
       "title": "台股含「金」量前十大ETF出列！多檔今年績效飆破4成 00701元月除息發紅包",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13UlZyRnItaUZIVDQwamJaUnc3V0FuOFo2SE1RQkVBZ25mQ21OcVNzRHRjNkp3dkZWMzZ1YjFWcEhPdC0zYzlJajNyZ1dtaHc?oc=5",
       "source": "鉅亨網",
       "time": "2026-12-25T18:18+08:00"
+     },
+     {
+      "title": "金控淨值排名洗牌！中信超車台新新光 玉山跳兩級、元大緊追兆豐",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CMERXNVk3SXNzbk5TYlNFRnNUaHY3Tk9rRHM1QTVHbEZINXFxdXFINFFQcEFwQkZYUEt3LW9LRWkwRWZ5czB4V0o4WHJHbUtIT01PdjN0LUtyd9IBX0FVX3lxTFBZd0xNVGQ0TVdzdkMwdWZKZlkxS0dyTlJHUlVmTDZvUS0xRF9qZ0E4T2dUdzFtYTJaV0FpRGFXdy12cHNqMVpGdVcwMTkzcy1seU03UnBST0I3SWJCWTJn?oc=5",
+      "source": "經濟日報",
+      "time": "2026-12-25T16:00+08:00"
      },
      {
       "title": "前十大通吃66%成交量：台灣證券商大者更大",
@@ -2268,12 +2274,6 @@
      {
       "title": "13家金控9月獲利 本周全揭露 市場關注展望與股利政策",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0M0lJYzU5ZUlkMm1tQTNVWFQ1UXJSOFV6VWpac3RjeGxmSnBOSHE0RUl1cEVieHdXVF9KOEh0WXZEcl9oWHg1ZHVIRkV4ZENJRC1wVEEyMHcyZ9IBX0FVX3lxTFBoTW5TLXBESnpRSzRXRG5jQ1BxWXRNbm9zcUVveTJ1RjJaNmo3eDVTV2FjbmZGc0VFdUoyc1pPWURrWUNsZGJTb1NOaThSLUo5VDV2cFVIeHhXaktYQkVV?oc=5",
-      "source": "經濟日報",
-      "time": "2026-12-24T16:00+08:00"
-     },
-     {
-      "title": "金控淨值排名洗牌！中信超車台新新光 玉山跳兩級、元大緊追兆豐",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CMERXNVk3SXNzbk5TYlNFRnNUaHY3Tk9rRHM1QTVHbEZINXFxdXFINFFQcEFwQkZYUEt3LW9LRWkwRWZ5czB4V0o4WHJHbUtIT01PdjN0LUtyd9IBX0FVX3lxTFBZd0xNVGQ0TVdzdkMwdWZKZlkxS0dyTlJHUlVmTDZvUS0xRF9qZ0E4T2dUdzFtYTJaV0FpRGFXdy12cHNqMVpGdVcwMTkzcy1seU03UnBST0I3SWJCWTJn?oc=5",
       "source": "經濟日報",
       "time": "2026-12-24T16:00+08:00"
      },
@@ -2364,10 +2364,10 @@
     "kind": "industry",
     "items": [
      {
-      "title": "台灣DRAM出口墨西哥暴增！AI伺服器重塑北美供應鏈，記憶體價格飆漲300% | 李靖棠 | 新聞",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TOFFZS25wWUlMTElOX29OT1Vndk1oWlJNUGVqYUxtc0tmdDBZbFd6d1VJTlYxRWxGZXAwVW5SU0lPVkN5SnpkSkZpZWdJZw?oc=5",
-      "source": "風傳媒",
-      "time": "2026-12-26T17:10+08:00"
+      "title": "台灣DRAM出口墨西哥暴增！AI伺服器重塑北美供應鏈，記憶體價格飆漲300%",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPcjZtT3p0MjFvN3VwbkptNGlpZnFXQ1hYZEpvek42WXFqZXNuajdVa3QzV1pxZVJiTE9pZ3BtWmFPM2pTSlBjal80TXU5STlnOVh4VjlIbkRUeTdqeUZHNnJacGtNMFlrODFXbzIzaXk5Rm1HZ0pEUmdEcjVLOThIcnhzbWFUM0owdHU5eWtnSWZNZlplWmhyQVkwS2pyRFQyUDEwWEt1MlFqSGNfeFp3QTc0Q2JCczRrU3Z0ZmJRUHlSSExHRmJiUDV5bGhrOFBtVW51UGJqR29reVpRVGFlNHY0bDZnLW00ZEpWbVIybGVjMlgtU0VYdTh2MTU4TUh0aUtnZDBPTHQ1WTlLdkxLc1pmNERMb2lZM0lYTmtUaHJQVmd6R0dKNHdhakNwWm0yV3E0R1FUUU4wb1BycWNfY2VoR1F3cFRIZWhsV1ZjS3hjQi1oVndtYjZMaEJOV1ZsNUNmeEY3ejJ3U09KQUd3R3NaSUJpalFmVXZqNXFkNmtRQkFrcm04MlNKZ1V1Yzlzb2NVRjhpeFR6dw?oc=5",
+      "source": "Yahoo新聞",
+      "time": "2026-12-26T19:10+08:00"
      },
      {
       "title": "出口管制掀逆風 技嘉喊明年仍高度成長 華碩AI伺服器訂單續增",
@@ -2431,6 +2431,24 @@
     "kind": "industry",
     "items": [
      {
+      "title": "鴻海股價225元00406A狂買4000張！外資週賣2.71萬張，內資接得住嗎？",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lQURlSUdzS0FGY2xnZUptYzhWSmlncU9LMWR2NTd2bmdMNDU0d1E4T3dZTjAwTkJPVjVXUnVJbHlZZkpGVGRNbS1rM0F4ajNpVFVLY2hGRmFlSF9KMmfSAWNBVV95cUxNLTdLOWNuOWVHWnQ0RUp1SXJRNlg4QVYxRXJvdkNvNGN2b3duNUZpbjBhLXhtTG1UZkRIVTRsdG9WbGNlbVRORVQtdkdRS3JzV0xNMkZVLWZFcmYxZ2JNeHU4T3M?oc=5",
+      "source": "vocus.cc",
+      "time": "2026-12-26T20:42+08:00"
+     },
+     {
+      "title": "AI伺服器淪提款機！外資出清「這2檔」6.5萬張 連賣鴻海2週帶走167億元",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZTFaZ2JxTHNuaDVFZE9kYW9COTVXNDhZZVdZMHRvNWRJZ252ZGpuN0lmWlZZd3hEaDRYUzdPZEJLS2lpUjk2Z3hSMU9MMm1udVBPSzhHOTdHekduRjNtV1Bjc1NuSGFuUWZ0bTRCWWU5SFhjWUtVN1lsLUd1Mzl3MlQxQmJTOGxPSXQ1X0FueFNvZXBya2JIYWlZOWlhTUJJTGw1V2lqUlR3TEpqVEV4MXpTdEhBV1F6aWxJRnBjVDdtVGUxbTBNSzBlZWsxdGNsQXlucjZXQWVNNnl1eDZyWHNRZkJ0eklaVHQ2aXc0T2Z2QVJvZUQxYkVQLXVXOHhyaEJYdTFiQU8yMTMtN3dpQVZxalV0eVR1NE9F?oc=5",
+      "source": "Yahoo股市",
+      "time": "2026-12-26T19:50+08:00"
+     },
+     {
+      "title": "一早被錢砸醒！鴻海分紅今入帳「員工嗨領百萬元」　靠AI賺翻了",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Db1F5VWtuRDA4cHNpOTFhazBkN3NiUGV0SnctbkMyMlM0THp3elB6enhFLXFGbkFwSUxmZ0tXenhFTTdzUTRDYdIBTEFVX3lxTE5BTVBCUFczc25jU0J4ZF90TmllWkp1eWQ1Y1AxNW1lLUNkSnRqako5VzQ2cVAwN292V2NkdUxaSTk0bHgzWmtpMXVJTDQ?oc=5",
+      "source": "三立新聞",
+      "time": "2026-12-26T14:41+08:00"
+     },
+     {
       "title": "鴻海股價225元AI資料中心6個月變2週！休士頓模組出貨，賣機櫃變賣整廠嗎？",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZVms3UDM5elNtTXh2b1Q2UklkUjBzMWFTcEx0ekVqNHBlNjdSR3BERmJWS0hKMlkzcFpNQl9lNE5xNmM4aHRpWUQ3R2tla0VURjR0dktVc1Q5SW9hV0HSAWNBVV95cUxNYTZJTDRqaUo2X01fSmVSSkxFTGk4TEdxel9wWGJ0eUprSUN3c0RDdkxxc19GaTF4bWY1cFgyM3R6TnNRbHZ6cXhHTUhEaWZpeUJyY1NfVVEyNVdVWXlaVHBsUW8?oc=5",
       "source": "vocus.cc",
@@ -2471,24 +2489,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qcDlXdUx0Ny1PZmk4UmVRT3M4TnRxbFJPQkJGZkhlZnVrY3lPSXpldFl6bWxWMXA4d3FqQTlUZkotVng1TFZqOGF6VnhaTXM3QU1ibDhWVl9Sd9IBX0FVX3lxTE16MmFyZDlIZjNXck9jLVk3aGN2WEMwaDB1YkRpeXh1aVhxU2ltYzBMT0ZMajkyV3dzR1h6Z1NGOENQMXM3T19NN1RYcUgyc0ZYWjlyUGFSUGdmNjFXRU5N?oc=5",
       "source": "經濟日報",
       "time": "2026-12-25T16:00+08:00"
-     },
-     {
-      "title": "美嚴查伺服器出貨軌跡 代工廠成本間接拉高",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tQ3pCeDMxeFl5UzExUk8zR2NaSjFPcHpsRmwxOXhYdXhySU9zTGlqUUdGR0VFdlNWeEpkdlNSVkJ6SDJzMjgtNUc5c21BbjhnTXdFRWc1MFlpQdIBX0FVX3lxTE9XTHZXcFJmR1NMWktRd241QXF0QVJIWk1hLU10Z1JTMDdOTl9MZnl0MHduT2FLeXU0VGdmRi1Ic05wMTlyelgyVUt2MjZyZTlYWUVZOEEyLUVxUVBwQy1n?oc=5",
-      "source": "經濟日報",
-      "time": "2026-12-25T16:00+08:00"
-     },
-     {
-      "title": "鴻海股價225元休市拚機器人！3天2筆合作2027年量產，AI伺服器外新引擎嗎？",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mN1p6X1I1T29ETS1uNFZEbnlEUXByOTVCNzU4SUVKMktLYlpYZFZuWVVpT2xFWG9MRnNUR2ZfWXh3VlE1SUN1blJUMl9XLXhLR2pfWEU0Q2pMaUgyT3fSAWNBVV95cUxPWGt4R243ZFdmbDVGaWlwZXY5MkF5dVpPcGI5emV5eVJZLWtkYnN5dDNpeWJXaGtscDNxei1uc2JUVHU4ZTlCc09tYjJ0a3FyNGJab3hYeXVEWEtUTktYNHpKZms?oc=5",
-      "source": "vocus.cc",
-      "time": "2026-12-25T13:18+08:00"
-     },
-     {
-      "title": "〈熱門股〉神準搶攻地端AI訂單看到2027年底 谷底反彈周漲21.2%",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPcTM3YmhhR05JbXBxOFdCVXdfVGxVZ2xpTGhldTM0bm9VZEtGLTZQT3VtRENrTmtaT3pLUXFvYm5Ra3B6MnNCd0Y0ZC1JOTNoeFBLSmxQRndORnhNX3JBUVA3SDE1OHUxZHJLZU00ZTZQd3NtZEtwT2tqX25tck5aWXZCRlNTR05vc0lwOEJ2VF9oMTZSN1R3M19hN3JvVnVSa1hjdFdZT3VnU1hsVHhoYnhNOTZTZE01X095MmR4c0V3cFRJcjEzcGM2a1BUSWJweGNna2hlNzhmeUxaOEt2VDBER0l3RXpxMWdGOG5aVFE2dl9ROE9QUl91bjdnT0c1R0lfOUNnZ1Y3RFkxeDMtTHphd25oOWpXbTJPdFdISndFMHJ4SFNUM0xaVFpjYjM0QnIxU2oyMTVnOTZUb1JkcXE4eWdtOHdTZ3dER1U2QkNORzViVlg2SVVfRW93N3AyOGpiQzhkX0lsUQ?oc=5",
-      "source": "Yahoo 財經",
-      "time": "2026-12-25T09:45+08:00"
      }
     ]
    },
@@ -2565,6 +2565,12 @@
     "kind": "industry",
     "items": [
      {
+      "title": "迎春季煉油歲修利多！台塑化獲美系外資喊買得投信砸78億奪買超王「這檔」獲00919納入助攻也入榜",
+      "link": "https://news.google.com/rss/articles/CBMisARBVV95cUxNcE5EZS1tRG41Qjk3NnJmSFUzVDA0RklOYldIN0lzQUtLVjlPV1VLUkQyVjZyUS1Ycm90Q2tteHpmSDZXV2lObkhrZFVOdXh6ZXAzRUdBUzhFNEoweWRQQk84WHRmY2M5T2dtV0JER3VuTmNTTUNOanJzR2RFOTQzeFVYalBGNk82MDJGdk41QkZPYU5PSXVXZGtxc19QSFp5S3A4eEl2UW1TMHJVTFZ6QWwwUExycllzZG1rd3ZiN0M5UUtOTnNMMllEMVZjVkxQUXNJYzBIRk5WaW5mU1N2WXdHelRITzNjQ3VTZE1kbkNfVm9hZ2xlR2swX0xaUnpSSTcxUHpMcGJrUGpvYnJIcEpWd0F0M2xlV3VQT29GZGVMZHMtOTBDanBsWmM5ZGpFSWxhRzJnQ1RoMTZ0QkFGRWw3QnV2aTY5R3dFc1FpdkN5M0F5b2t4aVEtQkpjTUVlNldhYmpuclhYVlZlTHozY3hHVEhvaEdDR1VKRVRlcV9wSEpiVWxNNGNycDI3b1FuaVZEMng4UzhRbE5PS0Z6dHRlWFNFRkxHbFhKelQ1MldmUWVlVDV5QlJIZUxiXzdxcFgyX0RUYWhVVE5Ha0JZYU9YQ09FX0FiTVBQdE51dF9YOTZyLXRQaTZZVTBfZmJTQmdvNVFMN1ByZUM5SFRpUTNVc3JoSlJzeTI5bU5wdm1WcExwNHUzNHlRZ2VWNE9wdmNiTFlEWUVUUmwwTkRPag?oc=5",
+      "source": "Yahoo股市",
+      "time": "2026-12-26T19:10+08:00"
+     },
+     {
       "title": "台塑四寶今年發出244億股利！前三季狂賺1847億 台塑化周漲近6％、配息雙居冠",
       "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNNjd1bjJ6T1ZHRW41TEtkU01ubVlKbFRuamRQYXdnY05RLTVkZkRUUVZfcnNIYjF1MHJCRXhUUURlMXdLbEQzYWQ5NlRNcTUtRDIxbFJBcEx6TDM0eVJVVGd4cV9Hd2U4M1BSMHp2UmlHZWNaQWpQSWV1aE1kd0dqRFV2M2RmOVl3VThjV3JuVVAtZTdKc3BZQnlCQnJqUmp5WnlRNlZVdk1MaEVkeGpka3A5Nm9FM3JqOUk4WkZZSmhMbDNvd0N4RExHOVVMQkx5Yms1Q0M3Y0tzUl9CTWpmUWFFckJrdXhHYVdJQlZHSUUtbHJadXFGMkl0c0NVUzNocW90bnBpM2JyZ2l5N2dFSE9jaHg0Z2dQTG9HNVAxbWlJMXZXRzNtdE1LRG9aNUJGZFVXanY3TEk0ZHZRYjVZZGNFbkRZLTIwZ094SVJKaWYxUEIxdjJjcU5GYUZITmN1aWRHZ1BIeEw5bVNqZGZyRXNmOUgzRWU3U0R6YWhuV3g3WWF0RFlTaUxfc1ZYU1RhY0s2WWJSeGI4WTVfbE1xN1NHd0VIbHZ3VmxsSkxxSFp5NEdNeTgxTF93?oc=5",
       "source": "Yahoo股市",
@@ -2583,14 +2589,14 @@
       "time": "2026-12-26T09:49+08:00"
      },
      {
-      "title": "《台北股市》投信24日買超股：台塑化、大聯大、廣達",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0k1WFZmV1JSZGtObGFHVkJJZ0w3NFMzeTBmbnJYTW1Zd0s3R3g4bHJTT2NDTEhrYmlJb0FKX2VTUlBjbmVvd05rUUoxUkpuNW5HVXByQUhld3VYaGtGNDMyaENObDQxU0ZVcUpUb1kxREU0UmR0b0xhMF9FUWhzaGVUUE01Y2lJ?oc=5",
+      "title": "《台北股市》外資24日賣超股：台塑化、聯電、大聯大",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDFocVRjcmFnSHdqQXFrcnFzMC1wR3UwbENOY19FQm1MdURkaUxvSHdvdTFEdlNTWlJmdTRmekZlN1lGV3hmQmdIOC1kMUgxOVRfeVFReFlzUXFWd1FrMmZYUDNLUzdWQnBUVG5Zb0hMLWRodHZlRHZXbzlwTGVPU1UweUhlN3RH?oc=5",
       "source": "富聯網",
       "time": "2026-12-26T09:43+08:00"
      },
      {
-      "title": "《台北股市》外資24日賣超股：台塑化、聯電、大聯大",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDFocVRjcmFnSHdqQXFrcnFzMC1wR3UwbENOY19FQm1MdURkaUxvSHdvdTFEdlNTWlJmdTRmekZlN1lGV3hmQmdIOC1kMUgxOVRfeVFReFlzUXFWd1FrMmZYUDNLUzdWQnBUVG5Zb0hMLWRodHZlRHZXbzlwTGVPU1UweUhlN3RH?oc=5",
+      "title": "《台北股市》投信24日買超股：台塑化、大聯大、廣達",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0k1WFZmV1JSZGtObGFHVkJJZ0w3NFMzeTBmbnJYTW1Zd0s3R3g4bHJTT2NDTEhrYmlJb0FKX2VTUlBjbmVvd05rUUoxUkpuNW5HVXByQUhld3VYaGtGNDMyaENObDQxU0ZVcUpUb1kxREU0UmR0b0xhMF9FUWhzaGVUUE01Y2lJ?oc=5",
       "source": "富聯網",
       "time": "2026-12-26T09:43+08:00"
      },
@@ -2617,12 +2623,6 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPblhjWHVTcG83QlFnRFNzaFBLaVdZLU4zTU1YZm10VWZ1RVdYMkl0MXNyT2lTR29ZZThfdVN6djJVRWxTaC1TYXpPajU1dXM2QUI0akVONkRjRVFSX0F5b1diTGNvVjZWMWlyYUVxdFltN1BOV1B5bUQ4akYwcFplRWRJR1pselZR?oc=5",
       "source": "富聯網",
       "time": "2026-12-25T10:04+08:00"
-     },
-     {
-      "title": "11月營業氣候測驗點1升2降服務業一年新低| 金融",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IcEh2aWU5eURkZTJfTUVzT3FONlE1bVVQcUQ2U3lISWV6NUs4Zk5CVDlCeDlZYnkxbDZPRFlUdTVtaXVmYlllWmVIN2hzNy1PSG5CcXlEUTh6bEtv?oc=5",
-      "source": "非凡新聞台",
-      "time": "2026-12-25T01:44+08:00"
      }
     ]
    }
