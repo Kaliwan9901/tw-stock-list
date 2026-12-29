@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:48:19+08:00",
+ "updated": "2026-12-29T16:17:53+08:00",
  "stocks": [
   {
    "code": "5904",
@@ -3449,13 +3449,13 @@
    "name": "台指期",
    "symbol": "TXFA7-M",
    "session": "夜盤",
-   "price": 39233.0,
+   "price": 39197.0,
    "prev_close": 39079.0,
    "open": 39079.0,
    "high": 39303.0,
    "low": 39051.0,
-   "volume": 1953.0,
-   "time": "2026-12-29T15:47:34+08:00",
+   "volume": 2934.0,
+   "time": "2026-12-29T16:17:50+08:00",
    "source": "TAIFEX",
    "code": "TXF",
    "contract": "1月",
@@ -3517,8 +3517,8 @@
      38359.0
     ]
    ],
-   "change": 154.0,
-   "change_pct": 0.39
+   "change": 118.0,
+   "change_pct": 0.3
   },
   {
    "code": "TPEX",
